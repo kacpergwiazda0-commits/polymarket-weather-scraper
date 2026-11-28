@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-28T14:00:06Z",
+  "scraped_at_utc": "2026-11-28T15:00:07Z",
   "city": "Lucknow",
   "city_slug": "lucknow",
   "station_icao": "VILK",
@@ -18,20 +18,21 @@
     {
       "date": "2026-11-28",
       "unit": "C",
-      "highest_temperature": 19,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 18,
+      "highest_temperature_duration_hours": 2,
       "highest_temperature_hours": [
-        "19:30"
+        "20:30",
+        "21:30"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 19.27,
+      "highest_temperature_max_consecutive_hours": 2,
+      "highest_temperature_exact": 18.39,
       "highest_temperature_exact_hours": [
-        "19:30"
+        "20:30"
       ],
-      "highest_temperature_c": 19.27,
-      "highest_temperature_f": 66.69,
+      "highest_temperature_c": 18.39,
+      "highest_temperature_f": 65.1,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-28T14:00:06Z",
+      "high_first_predicted_at_utc": "2026-11-28T15:00:07Z",
       "lowest_temperature": 17,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +40,25 @@
         "23:30"
       ],
       "lowest_temperature_exact": 16.63,
-      "avg_temperature": 17.82,
-      "max_feels_like": 20,
+      "avg_temperature": 17.46,
+      "max_feels_like": 19,
       "min_feels_like": 17,
       "max_humidity_pct": 73.0,
-      "min_humidity_pct": 66.0,
-      "avg_humidity_pct": 69.4,
+      "min_humidity_pct": 68.0,
+      "avg_humidity_pct": 70.2,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 4.36,
-      "max_wind_speed_mph": 2.71,
-      "max_wind_gust_kmh": 6.18,
-      "max_wind_gust_mph": 3.84,
-      "avg_cloud_cover_pct": 77.2,
-      "avg_pressure_hpa": 1020.8,
+      "max_wind_speed_kmh": 4.19,
+      "max_wind_speed_mph": 2.6,
+      "max_wind_gust_kmh": 6.15,
+      "max_wind_gust_mph": 3.82,
+      "avg_cloud_cover_pct": 72.5,
+      "avg_pressure_hpa": 1020.9,
       "max_uv_index": 0.0,
       "dominant_condition": "MostlyCloudy",
-      "hours_analyzed": 5
+      "hours_analyzed": 4
     },
     {
       "date": "2026-11-29",
@@ -76,7 +77,7 @@
       ],
       "highest_temperature_c": 25.7,
       "highest_temperature_f": 78.26,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-28T11:00:07Z",
       "lowest_temperature": 13,
       "lowest_temperature_duration_hours": 3,
@@ -125,7 +126,7 @@
       ],
       "highest_temperature_c": 24.98,
       "highest_temperature_f": 76.96,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 13,
       "lowest_temperature_duration_hours": 4,
@@ -172,7 +173,7 @@
       ],
       "highest_temperature_c": 24.8,
       "highest_temperature_f": 76.64,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 13,
       "lowest_temperature_duration_hours": 4,
@@ -218,7 +219,7 @@
       ],
       "highest_temperature_c": 24.53,
       "highest_temperature_f": 76.15,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-28T11:00:07Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 2,
@@ -264,7 +265,7 @@
       ],
       "highest_temperature_c": 23.92,
       "highest_temperature_f": 75.06,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 4,
@@ -313,7 +314,7 @@
       ],
       "highest_temperature_c": 23.45,
       "highest_temperature_f": 74.21,
-      "consecutive_scrapes_with_same_high": 6,
+      "consecutive_scrapes_with_same_high": 7,
       "high_first_predicted_at_utc": "2026-11-28T09:00:06Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 2,
@@ -345,40 +346,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-28T19:30",
-      "date_local": "2026-11-28",
-      "hour_local": "19:30",
-      "time_utc": "2026-11-28T14:00:00Z",
-      "temperature_c": 19.27,
-      "temperature_f": 66.69,
-      "temperature_market": 19,
-      "temperature_market_raw": 19.27,
-      "feels_like_c": 19.78,
-      "feels_like_f": 67.6,
-      "feels_like_market": 20,
-      "dew_point_c": 12.76,
-      "dew_point_f": 54.97,
-      "humidity_pct": 66.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 4.36,
-      "wind_speed_mph": 2.71,
-      "wind_gust_kmh": 6.18,
-      "wind_gust_mph": 3.84,
-      "wind_direction_deg": 78,
-      "wind_direction_cardinal": "ENE",
-      "cloud_cover_pct": 96.0,
-      "pressure_hpa": 1020.5,
-      "visibility_km": 13.73,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-28T20:30",
       "date_local": "2026-11-28",
       "hour_local": "20:30",
@@ -409,7 +376,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -443,7 +410,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5412,7 +5379,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 229,
+    "hours_count": 228,
     "reported_location": "Lucknow, India"
   }
 }

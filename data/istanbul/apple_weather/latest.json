@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-28T14:00:06Z",
+  "scraped_at_utc": "2026-11-28T15:00:07Z",
   "city": "Istanbul",
   "city_slug": "istanbul",
   "station_icao": "LTFM",
@@ -18,20 +18,20 @@
     {
       "date": "2026-11-28",
       "unit": "C",
-      "highest_temperature": 15,
+      "highest_temperature": 14,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "17:00"
+        "18:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 14.68,
+      "highest_temperature_exact": 13.86,
       "highest_temperature_exact_hours": [
-        "17:00"
+        "18:00"
       ],
-      "highest_temperature_c": 14.68,
-      "highest_temperature_f": 58.42,
+      "highest_temperature_c": 13.86,
+      "highest_temperature_f": 56.95,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-28T14:00:06Z",
+      "high_first_predicted_at_utc": "2026-11-28T15:00:07Z",
       "lowest_temperature": 13,
       "lowest_temperature_duration_hours": 5,
       "lowest_temperature_hours": [
@@ -42,12 +42,12 @@
         "23:00"
       ],
       "lowest_temperature_exact": 12.78,
-      "avg_temperature": 13.41,
-      "max_feels_like": 12,
+      "avg_temperature": 13.2,
+      "max_feels_like": 11,
       "min_feels_like": 9,
       "max_humidity_pct": 89.0,
-      "min_humidity_pct": 80.0,
-      "avg_humidity_pct": 85.0,
+      "min_humidity_pct": 81.0,
+      "avg_humidity_pct": 85.8,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -56,11 +56,11 @@
       "max_wind_speed_mph": 11.71,
       "max_wind_gust_kmh": 35.57,
       "max_wind_gust_mph": 22.1,
-      "avg_cloud_cover_pct": 97.9,
-      "avg_pressure_hpa": 1016.3,
+      "avg_cloud_cover_pct": 97.5,
+      "avg_pressure_hpa": 1016.4,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 7
+      "hours_analyzed": 6
     },
     {
       "date": "2026-11-29",
@@ -78,7 +78,7 @@
       ],
       "highest_temperature_c": 12.68,
       "highest_temperature_f": 54.82,
-      "consecutive_scrapes_with_same_high": 13,
+      "consecutive_scrapes_with_same_high": 14,
       "high_first_predicted_at_utc": "2026-11-28T02:00:06Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 3,
@@ -126,7 +126,7 @@
       ],
       "highest_temperature_c": 7.66,
       "highest_temperature_f": 45.79,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 6,
       "lowest_temperature_duration_hours": 4,
@@ -177,7 +177,7 @@
       ],
       "highest_temperature_c": 7.13,
       "highest_temperature_f": 44.83,
-      "consecutive_scrapes_with_same_high": 13,
+      "consecutive_scrapes_with_same_high": 14,
       "high_first_predicted_at_utc": "2026-11-28T02:00:06Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 11,
@@ -235,7 +235,7 @@
       ],
       "highest_temperature_c": 7.26,
       "highest_temperature_f": 45.07,
-      "consecutive_scrapes_with_same_high": 6,
+      "consecutive_scrapes_with_same_high": 7,
       "high_first_predicted_at_utc": "2026-11-28T09:00:06Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 10,
@@ -287,7 +287,7 @@
       ],
       "highest_temperature_c": 8.51,
       "highest_temperature_f": 47.32,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-28T12:00:06Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 5,
@@ -335,7 +335,7 @@
       ],
       "highest_temperature_c": 7.6,
       "highest_temperature_f": 45.68,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 4,
@@ -369,40 +369,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-28T17:00",
-      "date_local": "2026-11-28",
-      "hour_local": "17:00",
-      "time_utc": "2026-11-28T14:00:00Z",
-      "temperature_c": 14.68,
-      "temperature_f": 58.42,
-      "temperature_market": 15,
-      "temperature_market_raw": 14.68,
-      "feels_like_c": 12.21,
-      "feels_like_f": 53.98,
-      "feels_like_market": 12,
-      "dew_point_c": 11.27,
-      "dew_point_f": 52.29,
-      "humidity_pct": 80.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 13.26,
-      "wind_speed_mph": 8.24,
-      "wind_gust_kmh": 25.29,
-      "wind_gust_mph": 15.71,
-      "wind_direction_deg": 35,
-      "wind_direction_cardinal": "NE",
-      "cloud_cover_pct": 100.0,
-      "pressure_hpa": 1015.8,
-      "visibility_km": 23.38,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-28T18:00",
       "date_local": "2026-11-28",
       "hour_local": "18:00",
@@ -433,7 +399,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5504,7 +5470,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 231,
+    "hours_count": 230,
     "reported_location": "Istanbul, Türkiye"
   }
 }
