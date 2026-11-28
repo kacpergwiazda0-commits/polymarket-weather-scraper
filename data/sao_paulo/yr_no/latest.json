@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-28T20:00:07Z",
+  "scraped_at_utc": "2026-11-28T21:00:07Z",
   "city": "Sao Paulo",
   "city_slug": "sao_paulo",
   "station_icao": "SBGR",
@@ -18,20 +18,22 @@
     {
       "date": "2026-11-28",
       "unit": "C",
-      "highest_temperature": 20,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 19,
+      "highest_temperature_duration_hours": 3,
       "highest_temperature_hours": [
-        "17:00"
+        "18:00",
+        "19:00",
+        "20:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 19.6,
+      "highest_temperature_max_consecutive_hours": 3,
+      "highest_temperature_exact": 19.3,
       "highest_temperature_exact_hours": [
-        "17:00"
+        "18:00"
       ],
-      "highest_temperature_c": 19.6,
-      "highest_temperature_f": 67.28,
+      "highest_temperature_c": 19.3,
+      "highest_temperature_f": 66.74,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
+      "high_first_predicted_at_utc": "2026-11-28T21:00:07Z",
       "lowest_temperature": 18,
       "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
@@ -40,25 +42,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 17.8,
-      "avg_temperature": 18.63,
+      "avg_temperature": 18.47,
       "max_feels_like": null,
       "min_feels_like": null,
       "max_humidity_pct": 98.9,
-      "min_humidity_pct": 93.7,
-      "avg_humidity_pct": 96.5,
+      "min_humidity_pct": 93.8,
+      "avg_humidity_pct": 97.0,
       "max_precip_prob_pct": null,
-      "total_precip_mm": 1.0,
-      "total_rain_mm": 1.0,
+      "total_precip_mm": 0.7,
+      "total_rain_mm": 0.7,
       "total_snow_cm": null,
-      "max_wind_speed_kmh": 15.12,
-      "max_wind_speed_mph": 9.4,
+      "max_wind_speed_kmh": 12.6,
+      "max_wind_speed_mph": 7.83,
       "max_wind_gust_kmh": null,
       "max_wind_gust_mph": null,
-      "avg_cloud_cover_pct": 87.5,
-      "avg_pressure_hpa": 1015.7,
-      "max_uv_index": 1.0,
+      "avg_cloud_cover_pct": 85.4,
+      "avg_pressure_hpa": 1016.0,
+      "max_uv_index": 0.1,
       "dominant_condition": "Partlycloudy Night",
-      "hours_analyzed": 7
+      "hours_analyzed": 6
     },
     {
       "date": "2026-11-29",
@@ -77,7 +79,7 @@
       ],
       "highest_temperature_c": 23.3,
       "highest_temperature_f": 73.94,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 18,
       "lowest_temperature_duration_hours": 8,
@@ -127,7 +129,7 @@
       ],
       "highest_temperature_c": 25.0,
       "highest_temperature_f": 77.0,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 17,
       "lowest_temperature_duration_hours": 1,
@@ -177,7 +179,7 @@
       ],
       "highest_temperature_c": 22.4,
       "highest_temperature_f": 72.32,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-28T12:00:06Z",
       "lowest_temperature": 18,
       "lowest_temperature_duration_hours": 6,
@@ -225,7 +227,7 @@
       ],
       "highest_temperature_c": 24.6,
       "highest_temperature_f": 76.28,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-28T12:00:06Z",
       "lowest_temperature": 19,
       "lowest_temperature_duration_hours": 4,
@@ -275,7 +277,7 @@
       ],
       "highest_temperature_c": 21.3,
       "highest_temperature_f": 70.34,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-28T12:00:06Z",
       "lowest_temperature": 17,
       "lowest_temperature_duration_hours": 2,
@@ -327,7 +329,7 @@
       ],
       "highest_temperature_c": 19.2,
       "highest_temperature_f": 66.56,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-28T12:00:06Z",
       "lowest_temperature": 16,
       "lowest_temperature_duration_hours": 3,
@@ -360,40 +362,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-28T17:00",
-      "date_local": "2026-11-28",
-      "hour_local": "17:00",
-      "time_utc": "2026-11-28T20:00:00Z",
-      "temperature_c": 19.6,
-      "temperature_f": 67.28,
-      "temperature_market": 20,
-      "temperature_market_raw": 19.6,
-      "feels_like_c": null,
-      "feels_like_f": null,
-      "feels_like_market": null,
-      "dew_point_c": 18.5,
-      "dew_point_f": 65.3,
-      "humidity_pct": 93.7,
-      "precip_prob_pct": null,
-      "precip_mm": 0.3,
-      "rain_mm": 0.3,
-      "snow_cm": null,
-      "wind_speed_kmh": 15.12,
-      "wind_speed_mph": 9.4,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "wind_direction_deg": 171,
-      "wind_direction_cardinal": "S",
-      "cloud_cover_pct": 100.0,
-      "pressure_hpa": 1014.0,
-      "visibility_km": null,
-      "uv_index": 1.0,
-      "air_quality_index": null,
-      "condition": "Lightrain",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-28T18:00",
       "date_local": "2026-11-28",
       "hour_local": "18:00",
@@ -424,7 +392,7 @@
       "uv_index": 0.1,
       "air_quality_index": null,
       "condition": "Rain",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -458,7 +426,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Lightrain",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -492,7 +460,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5495,7 +5463,7 @@
     }
   ],
   "extra_metadata": {
-    "updated_at": "2026-11-28T19:19:26Z",
+    "updated_at": "2026-11-28T19:19:19Z",
     "yr_web_coordinates": "-23.4356,-46.4731"
   }
 }
