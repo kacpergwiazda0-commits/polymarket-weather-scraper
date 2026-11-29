@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T01:00:07Z",
+  "scraped_at_utc": "2026-11-29T02:00:06Z",
   "city": "Chicago",
   "city_slug": "chicago",
   "station_icao": "KORD",
@@ -18,45 +18,45 @@
     {
       "date": "2026-11-28",
       "unit": "F",
-      "highest_temperature": 46,
+      "highest_temperature": 45,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "19:00"
+        "20:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 45.75,
+      "highest_temperature_exact": 44.94,
       "highest_temperature_exact_hours": [
-        "19:00"
+        "20:00"
       ],
-      "highest_temperature_c": 7.64,
-      "highest_temperature_f": 45.75,
+      "highest_temperature_c": 7.19,
+      "highest_temperature_f": 44.94,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-29T01:00:07Z",
+      "high_first_predicted_at_utc": "2026-11-29T02:00:06Z",
       "lowest_temperature": 43,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 42.87,
-      "avg_temperature": 44.31,
+      "avg_temperature": 43.95,
       "max_feels_like": 42,
       "min_feels_like": 40,
       "max_humidity_pct": 90.0,
-      "min_humidity_pct": 82.0,
-      "avg_humidity_pct": 85.8,
+      "min_humidity_pct": 84.0,
+      "avg_humidity_pct": 86.8,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 10.33,
-      "max_wind_speed_mph": 6.42,
+      "max_wind_speed_kmh": 10.0,
+      "max_wind_speed_mph": 6.21,
       "max_wind_gust_kmh": 22.9,
       "max_wind_gust_mph": 14.23,
-      "avg_cloud_cover_pct": 56.8,
-      "avg_pressure_hpa": 1008.8,
+      "avg_cloud_cover_pct": 69.5,
+      "avg_pressure_hpa": 1008.9,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 5
+      "hours_analyzed": 4
     },
     {
       "date": "2026-11-29",
@@ -75,7 +75,7 @@
       ],
       "highest_temperature_c": 7.75,
       "highest_temperature_f": 45.95,
-      "consecutive_scrapes_with_same_high": 5,
+      "consecutive_scrapes_with_same_high": 6,
       "high_first_predicted_at_utc": "2026-11-28T21:00:07Z",
       "lowest_temperature": 34,
       "lowest_temperature_duration_hours": 1,
@@ -120,7 +120,7 @@
       ],
       "highest_temperature_c": 4.13,
       "highest_temperature_f": 39.43,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-11-28T18:00:07Z",
       "lowest_temperature": 32,
       "lowest_temperature_duration_hours": 8,
@@ -171,7 +171,7 @@
       ],
       "highest_temperature_c": 6.67,
       "highest_temperature_f": 44.01,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-28T23:00:06Z",
       "lowest_temperature": 31,
       "lowest_temperature_duration_hours": 6,
@@ -220,7 +220,7 @@
       ],
       "highest_temperature_c": 9.49,
       "highest_temperature_f": 49.08,
-      "consecutive_scrapes_with_same_high": 5,
+      "consecutive_scrapes_with_same_high": 6,
       "high_first_predicted_at_utc": "2026-11-28T21:00:07Z",
       "lowest_temperature": 34,
       "lowest_temperature_duration_hours": 3,
@@ -266,7 +266,7 @@
       ],
       "highest_temperature_c": 12.03,
       "highest_temperature_f": 53.65,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-28T17:00:06Z",
       "lowest_temperature": 42,
       "lowest_temperature_duration_hours": 3,
@@ -314,7 +314,7 @@
       ],
       "highest_temperature_c": 12.88,
       "highest_temperature_f": 55.18,
-      "consecutive_scrapes_with_same_high": 5,
+      "consecutive_scrapes_with_same_high": 6,
       "high_first_predicted_at_utc": "2026-11-28T21:00:07Z",
       "lowest_temperature": 42,
       "lowest_temperature_duration_hours": 1,
@@ -344,40 +344,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-11-28T19:00",
-      "date_local": "2026-11-28",
-      "hour_local": "19:00",
-      "time_utc": "2026-11-29T01:00:00Z",
-      "temperature_c": 7.64,
-      "temperature_f": 45.75,
-      "temperature_market": 46,
-      "temperature_market_raw": 45.75,
-      "feels_like_c": 4.66,
-      "feels_like_f": 40.39,
-      "feels_like_market": 40,
-      "dew_point_c": 4.76,
-      "dew_point_f": 40.57,
-      "humidity_pct": 82.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 10.33,
-      "wind_speed_mph": 6.42,
-      "wind_gust_kmh": 22.38,
-      "wind_gust_mph": 13.91,
-      "wind_direction_deg": 236,
-      "wind_direction_cardinal": "SW",
-      "cloud_cover_pct": 6.0,
-      "pressure_hpa": 1008.3,
-      "visibility_km": 20.13,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-11-28T20:00",
       "date_local": "2026-11-28",
@@ -409,7 +375,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5412,7 +5378,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 229,
+    "hours_count": 228,
     "reported_location": "Chicago, IL"
   }
 }
