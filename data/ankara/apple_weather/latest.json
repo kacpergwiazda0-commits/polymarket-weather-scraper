@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T17:00:08Z",
+  "scraped_at_utc": "2026-11-29T18:00:06Z",
   "city": "Ankara",
   "city_slug": "ankara",
   "station_icao": "LTAC",
@@ -18,20 +18,20 @@
     {
       "date": "2026-11-29",
       "unit": "C",
-      "highest_temperature": 6,
+      "highest_temperature": 5,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "20:00"
+        "21:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 5.64,
+      "highest_temperature_exact": 4.86,
       "highest_temperature_exact_hours": [
-        "20:00"
+        "21:00"
       ],
-      "highest_temperature_c": 5.64,
-      "highest_temperature_f": 42.15,
+      "highest_temperature_c": 4.86,
+      "highest_temperature_f": 40.75,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-29T17:00:08Z",
+      "high_first_predicted_at_utc": "2026-11-29T18:00:06Z",
       "lowest_temperature": 4,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +39,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 3.78,
-      "avg_temperature": 4.63,
-      "max_feels_like": 4,
+      "avg_temperature": 4.29,
+      "max_feels_like": 3,
       "min_feels_like": 3,
       "max_humidity_pct": 87.0,
-      "min_humidity_pct": 75.0,
-      "avg_humidity_pct": 81.5,
+      "min_humidity_pct": 80.0,
+      "avg_humidity_pct": 83.7,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 6.89,
-      "max_wind_speed_mph": 4.28,
+      "max_wind_speed_kmh": 6.76,
+      "max_wind_speed_mph": 4.2,
       "max_wind_gust_kmh": 13.15,
       "max_wind_gust_mph": 8.17,
-      "avg_cloud_cover_pct": 15.2,
-      "avg_pressure_hpa": 1019.0,
+      "avg_cloud_cover_pct": 18.3,
+      "avg_pressure_hpa": 1019.3,
       "max_uv_index": 0.0,
-      "dominant_condition": "Clear",
-      "hours_analyzed": 4
+      "dominant_condition": "MostlyClear",
+      "hours_analyzed": 3
     },
     {
       "date": "2026-11-30",
@@ -75,7 +75,7 @@
       ],
       "highest_temperature_c": 5.67,
       "highest_temperature_f": 42.21,
-      "consecutive_scrapes_with_same_high": 19,
+      "consecutive_scrapes_with_same_high": 20,
       "high_first_predicted_at_utc": "2026-11-28T23:00:06Z",
       "lowest_temperature": 1,
       "lowest_temperature_duration_hours": 2,
@@ -123,7 +123,7 @@
       ],
       "highest_temperature_c": 3.37,
       "highest_temperature_f": 38.07,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-29T11:48:12Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 6,
@@ -172,7 +172,7 @@
       ],
       "highest_temperature_c": 4.8,
       "highest_temperature_f": 40.64,
-      "consecutive_scrapes_with_same_high": 15,
+      "consecutive_scrapes_with_same_high": 16,
       "high_first_predicted_at_utc": "2026-11-29T03:00:06Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 3,
@@ -220,7 +220,7 @@
       ],
       "highest_temperature_c": 4.92,
       "highest_temperature_f": 40.86,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-29T11:48:12Z",
       "lowest_temperature": 1,
       "lowest_temperature_duration_hours": 9,
@@ -272,7 +272,7 @@
       ],
       "highest_temperature_c": 4.22,
       "highest_temperature_f": 39.6,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T17:00:08Z",
       "lowest_temperature": -3,
       "lowest_temperature_duration_hours": 2,
@@ -319,7 +319,7 @@
       ],
       "highest_temperature_c": 2.18,
       "highest_temperature_f": 35.92,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T17:00:08Z",
       "lowest_temperature": -3,
       "lowest_temperature_duration_hours": 5,
@@ -354,40 +354,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-29T20:00",
-      "date_local": "2026-11-29",
-      "hour_local": "20:00",
-      "time_utc": "2026-11-29T17:00:00Z",
-      "temperature_c": 5.64,
-      "temperature_f": 42.15,
-      "temperature_market": 6,
-      "temperature_market_raw": 5.64,
-      "feels_like_c": 3.85,
-      "feels_like_f": 38.93,
-      "feels_like_market": 4,
-      "dew_point_c": 1.55,
-      "dew_point_f": 34.79,
-      "humidity_pct": 75.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 6.89,
-      "wind_speed_mph": 4.28,
-      "wind_gust_kmh": 13.13,
-      "wind_gust_mph": 8.16,
-      "wind_direction_deg": 53,
-      "wind_direction_cardinal": "NE",
-      "cloud_cover_pct": 6.0,
-      "pressure_hpa": 1018.0,
-      "visibility_km": 26.81,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-29T21:00",
       "date_local": "2026-11-29",
       "hour_local": "21:00",
@@ -418,7 +384,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5387,7 +5353,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 228,
+    "hours_count": 227,
     "reported_location": "Ankara, Türkiye"
   }
 }

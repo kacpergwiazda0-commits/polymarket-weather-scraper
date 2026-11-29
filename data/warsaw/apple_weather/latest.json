@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T17:00:08Z",
+  "scraped_at_utc": "2026-11-29T18:00:06Z",
   "city": "Warsaw",
   "city_slug": "warsaw",
   "station_icao": "EPWA",
@@ -18,32 +18,35 @@
     {
       "date": "2026-11-29",
       "unit": "C",
-      "highest_temperature": -3,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": -4,
+      "highest_temperature_duration_hours": 4,
       "highest_temperature_hours": [
-        "18:00"
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": -3.44,
+      "highest_temperature_max_consecutive_hours": 4,
+      "highest_temperature_exact": -3.75,
       "highest_temperature_exact_hours": [
-        "18:00"
+        "19:00"
       ],
-      "highest_temperature_c": -3.44,
-      "highest_temperature_f": 25.81,
-      "consecutive_scrapes_with_same_high": 2,
-      "high_first_predicted_at_utc": "2026-11-29T16:00:06Z",
+      "highest_temperature_c": -3.75,
+      "highest_temperature_f": 25.25,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-11-29T18:00:06Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": -4.64,
-      "avg_temperature": -4.08,
-      "max_feels_like": -9,
+      "avg_temperature": -4.21,
+      "max_feels_like": -10,
       "min_feels_like": -11,
       "max_humidity_pct": 77.0,
-      "min_humidity_pct": 69.0,
-      "avg_humidity_pct": 73.0,
+      "min_humidity_pct": 71.0,
+      "avg_humidity_pct": 73.8,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -52,11 +55,11 @@
       "max_wind_speed_mph": 9.89,
       "max_wind_gust_kmh": 37.51,
       "max_wind_gust_mph": 23.31,
-      "avg_cloud_cover_pct": 23.7,
+      "avg_cloud_cover_pct": 25.2,
       "avg_pressure_hpa": 1039.0,
       "max_uv_index": 0.0,
       "dominant_condition": "MostlyClear",
-      "hours_analyzed": 6
+      "hours_analyzed": 5
     },
     {
       "date": "2026-11-30",
@@ -76,7 +79,7 @@
       ],
       "highest_temperature_c": -1.79,
       "highest_temperature_f": 28.78,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T17:00:08Z",
       "lowest_temperature": -6,
       "lowest_temperature_duration_hours": 6,
@@ -126,7 +129,7 @@
       ],
       "highest_temperature_c": 0.12,
       "highest_temperature_f": 32.22,
-      "consecutive_scrapes_with_same_high": 13,
+      "consecutive_scrapes_with_same_high": 14,
       "high_first_predicted_at_utc": "2026-11-29T05:00:06Z",
       "lowest_temperature": -6,
       "lowest_temperature_duration_hours": 6,
@@ -176,7 +179,7 @@
       ],
       "highest_temperature_c": 0.18,
       "highest_temperature_f": 32.32,
-      "consecutive_scrapes_with_same_high": 10,
+      "consecutive_scrapes_with_same_high": 11,
       "high_first_predicted_at_utc": "2026-11-29T08:00:06Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 8,
@@ -236,7 +239,7 @@
       ],
       "highest_temperature_c": 1.12,
       "highest_temperature_f": 34.02,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-29T09:00:06Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 7,
@@ -285,7 +288,7 @@
       ],
       "highest_temperature_c": 1.56,
       "highest_temperature_f": 34.81,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-11-29T10:00:06Z",
       "lowest_temperature": 0,
       "lowest_temperature_duration_hours": 17,
@@ -347,7 +350,7 @@
       ],
       "highest_temperature_c": 1.9,
       "highest_temperature_f": 35.42,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-29T09:00:06Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 9,
@@ -386,40 +389,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-29T18:00",
-      "date_local": "2026-11-29",
-      "hour_local": "18:00",
-      "time_utc": "2026-11-29T17:00:00Z",
-      "temperature_c": -3.44,
-      "temperature_f": 25.81,
-      "temperature_market": -3,
-      "temperature_market_raw": -3.44,
-      "feels_like_c": -8.86,
-      "feels_like_f": 16.05,
-      "feels_like_market": -9,
-      "dew_point_c": -8.31,
-      "dew_point_f": 17.04,
-      "humidity_pct": 69.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 14.06,
-      "wind_speed_mph": 8.74,
-      "wind_gust_kmh": 33.26,
-      "wind_gust_mph": 20.67,
-      "wind_direction_deg": 129,
-      "wind_direction_cardinal": "SE",
-      "cloud_cover_pct": 16.0,
-      "pressure_hpa": 1039.3,
-      "visibility_km": 28.46,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyClear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-29T19:00",
       "date_local": "2026-11-29",
       "hour_local": "19:00",
@@ -450,7 +419,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -484,7 +453,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -518,7 +487,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -552,7 +521,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5487,7 +5456,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 230,
+    "hours_count": 229,
     "reported_location": "Warsaw, Poland"
   }
 }
