@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T00:00:07Z",
+  "scraped_at_utc": "2026-11-29T01:00:07Z",
   "city": "Jakarta",
   "city_slug": "jakarta",
   "station_icao": "WIHH",
@@ -32,33 +32,35 @@
       ],
       "highest_temperature_c": 32.3,
       "highest_temperature_f": 90.14,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
-      "lowest_temperature": 26,
-      "lowest_temperature_duration_hours": 1,
+      "lowest_temperature": 27,
+      "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
-        "07:00"
+        "08:00",
+        "22:00",
+        "23:00"
       ],
-      "lowest_temperature_exact": 26.11,
-      "avg_temperature": 29.36,
+      "lowest_temperature_exact": 27.15,
+      "avg_temperature": 29.56,
       "max_feels_like": 34,
-      "min_feels_like": 28,
-      "max_humidity_pct": 90.0,
+      "min_feels_like": 29,
+      "max_humidity_pct": 86.0,
       "min_humidity_pct": 66.0,
-      "avg_humidity_pct": 76.6,
+      "avg_humidity_pct": 75.8,
       "max_precip_prob_pct": 51.0,
-      "total_precip_mm": 8.08,
-      "total_rain_mm": 8.08,
+      "total_precip_mm": 7.84,
+      "total_rain_mm": 7.84,
       "total_snow_cm": 0.0,
       "max_wind_speed_kmh": 8.11,
       "max_wind_speed_mph": 5.04,
       "max_wind_gust_kmh": 19.92,
       "max_wind_gust_mph": 12.38,
-      "avg_cloud_cover_pct": 92.3,
+      "avg_cloud_cover_pct": 91.9,
       "avg_pressure_hpa": 1012.7,
       "max_uv_index": 6.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 17
+      "hours_analyzed": 16
     },
     {
       "date": "2026-11-30",
@@ -80,7 +82,7 @@
       ],
       "highest_temperature_c": 31.42,
       "highest_temperature_f": 88.56,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-11-28T23:00:06Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 4,
@@ -128,7 +130,7 @@
       ],
       "highest_temperature_c": 32.28,
       "highest_temperature_f": 90.1,
-      "consecutive_scrapes_with_same_high": 22,
+      "consecutive_scrapes_with_same_high": 23,
       "high_first_predicted_at_utc": "2026-11-28T03:00:07Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 6,
@@ -176,7 +178,7 @@
       ],
       "highest_temperature_c": 33.55,
       "highest_temperature_f": 92.39,
-      "consecutive_scrapes_with_same_high": 16,
+      "consecutive_scrapes_with_same_high": 17,
       "high_first_predicted_at_utc": "2026-11-28T09:00:06Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 6,
@@ -228,7 +230,7 @@
       ],
       "highest_temperature_c": 33.42,
       "highest_temperature_f": 92.16,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 5,
@@ -276,7 +278,7 @@
       ],
       "highest_temperature_c": 34.0,
       "highest_temperature_f": 93.2,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-28T18:00:07Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 4,
@@ -324,7 +326,7 @@
       ],
       "highest_temperature_c": 33.01,
       "highest_temperature_f": 91.42,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-28T18:00:07Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 6,
@@ -360,40 +362,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-29T07:00",
-      "date_local": "2026-11-29",
-      "hour_local": "07:00",
-      "time_utc": "2026-11-29T00:00:00Z",
-      "temperature_c": 26.11,
-      "temperature_f": 79.0,
-      "temperature_market": 26,
-      "temperature_market_raw": 26.11,
-      "feels_like_c": 27.98,
-      "feels_like_f": 82.36,
-      "feels_like_market": 28,
-      "dew_point_c": 24.34,
-      "dew_point_f": 75.81,
-      "humidity_pct": 90.0,
-      "precip_prob_pct": 31.0,
-      "precip_mm": 0.24,
-      "rain_mm": 0.24,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 1.89,
-      "wind_speed_mph": 1.17,
-      "wind_gust_kmh": 6.96,
-      "wind_gust_mph": 4.32,
-      "wind_direction_deg": 227,
-      "wind_direction_cardinal": "SW",
-      "cloud_cover_pct": 98.0,
-      "pressure_hpa": 1013.8,
-      "visibility_km": 17.64,
-      "uv_index": 1.0,
-      "air_quality_index": null,
-      "condition": "Drizzle",
-      "is_daily_high_hour": false,
-      "is_daily_low_hour": true
-    },
-    {
       "time_local": "2026-11-29T08:00",
       "date_local": "2026-11-29",
       "hour_local": "08:00",
@@ -425,7 +393,7 @@
       "air_quality_index": null,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-11-29T09:00",
@@ -901,7 +869,7 @@
       "air_quality_index": null,
       "condition": "Rain",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-11-29T23:00",
@@ -935,7 +903,7 @@
       "air_quality_index": null,
       "condition": "Drizzle",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-11-30T00:00",
@@ -5835,7 +5803,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 241,
+    "hours_count": 240,
     "reported_location": "Jakarta, Indonesia"
   }
 }
