@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T03:00:06Z",
+  "scraped_at_utc": "2026-11-29T04:00:06Z",
   "city": "Los Angeles",
   "city_slug": "los_angeles",
   "station_icao": "KLAX",
@@ -30,7 +30,7 @@
       ],
       "highest_temperature_c": 18.4,
       "highest_temperature_f": 65.12,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T03:00:06Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 1,
@@ -74,7 +74,7 @@
       ],
       "highest_temperature_c": 21.6,
       "highest_temperature_f": 70.88,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 54,
       "lowest_temperature_duration_hours": 2,
@@ -122,7 +122,7 @@
       ],
       "highest_temperature_c": 19.6,
       "highest_temperature_f": 67.28,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-11-29T02:00:06Z",
       "lowest_temperature": 60,
       "lowest_temperature_duration_hours": 1,
@@ -165,7 +165,7 @@
       ],
       "highest_temperature_c": 15.9,
       "highest_temperature_f": 60.62,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 9,
@@ -216,7 +216,7 @@
       ],
       "highest_temperature_c": 20.9,
       "highest_temperature_f": 69.62,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 5,
@@ -264,7 +264,7 @@
       ],
       "highest_temperature_c": 20.1,
       "highest_temperature_f": 68.18,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 57,
       "lowest_temperature_duration_hours": 1,
@@ -315,7 +315,7 @@
       ],
       "highest_temperature_c": 16.8,
       "highest_temperature_f": 62.24,
-      "consecutive_scrapes_with_same_high": 20,
+      "consecutive_scrapes_with_same_high": 21,
       "high_first_predicted_at_utc": "2026-11-28T08:00:06Z",
       "lowest_temperature": 57,
       "lowest_temperature_duration_hours": 1,
@@ -5413,7 +5413,7 @@
     }
   ],
   "extra_metadata": {
-    "updated_at": "2026-11-29T01:19:21Z",
+    "updated_at": "2026-11-29T01:18:29Z",
     "yr_web_coordinates": "33.9425,-118.4081"
   }
 }
