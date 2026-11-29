@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T11:48:12Z",
+  "scraped_at_utc": "2026-11-29T12:00:07Z",
   "city": "Beijing",
   "city_slug": "beijing",
   "station_icao": "ZBAA",
@@ -18,32 +18,32 @@
     {
       "date": "2026-11-29",
       "unit": "C",
-      "highest_temperature": 4,
+      "highest_temperature": 3,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "19:00"
+        "20:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 3.82,
+      "highest_temperature_exact": 3.26,
       "highest_temperature_exact_hours": [
-        "19:00"
+        "20:00"
       ],
-      "highest_temperature_c": 3.82,
-      "highest_temperature_f": 38.88,
+      "highest_temperature_c": 3.26,
+      "highest_temperature_f": 37.87,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-29T11:48:12Z",
+      "high_first_predicted_at_utc": "2026-11-29T12:00:07Z",
       "lowest_temperature": 1,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 0.84,
-      "avg_temperature": 2.39,
-      "max_feels_like": 4,
+      "avg_temperature": 2.04,
+      "max_feels_like": 3,
       "min_feels_like": 1,
       "max_humidity_pct": 63.0,
-      "min_humidity_pct": 54.0,
-      "avg_humidity_pct": 58.0,
+      "min_humidity_pct": 55.0,
+      "avg_humidity_pct": 59.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -56,7 +56,7 @@
       "avg_pressure_hpa": 1016.1,
       "max_uv_index": 0.0,
       "dominant_condition": "Clear",
-      "hours_analyzed": 5
+      "hours_analyzed": 4
     },
     {
       "date": "2026-11-30",
@@ -73,7 +73,7 @@
       ],
       "highest_temperature_c": 17.1,
       "highest_temperature_f": 62.78,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-29T08:00:06Z",
       "lowest_temperature": 0,
       "lowest_temperature_duration_hours": 8,
@@ -123,7 +123,7 @@
       ],
       "highest_temperature_c": 9.56,
       "highest_temperature_f": 49.21,
-      "consecutive_scrapes_with_same_high": 23,
+      "consecutive_scrapes_with_same_high": 24,
       "high_first_predicted_at_utc": "2026-11-28T13:00:06Z",
       "lowest_temperature": 2,
       "lowest_temperature_duration_hours": 1,
@@ -167,7 +167,7 @@
       ],
       "highest_temperature_c": 9.98,
       "highest_temperature_f": 49.96,
-      "consecutive_scrapes_with_same_high": 23,
+      "consecutive_scrapes_with_same_high": 24,
       "high_first_predicted_at_utc": "2026-11-28T13:00:06Z",
       "lowest_temperature": 2,
       "lowest_temperature_duration_hours": 5,
@@ -214,7 +214,7 @@
       ],
       "highest_temperature_c": 9.56,
       "highest_temperature_f": 49.21,
-      "consecutive_scrapes_with_same_high": 23,
+      "consecutive_scrapes_with_same_high": 24,
       "high_first_predicted_at_utc": "2026-11-28T13:00:06Z",
       "lowest_temperature": 3,
       "lowest_temperature_duration_hours": 1,
@@ -258,7 +258,7 @@
       ],
       "highest_temperature_c": 8.7,
       "highest_temperature_f": 47.66,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-29T03:00:06Z",
       "lowest_temperature": 2,
       "lowest_temperature_duration_hours": 3,
@@ -306,7 +306,7 @@
       ],
       "highest_temperature_c": 6.86,
       "highest_temperature_f": 44.35,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-11-29T03:00:06Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 14,
@@ -350,40 +350,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-29T19:00",
-      "date_local": "2026-11-29",
-      "hour_local": "19:00",
-      "time_utc": "2026-11-29T11:00:00Z",
-      "temperature_c": 3.82,
-      "temperature_f": 38.88,
-      "temperature_market": 4,
-      "temperature_market_raw": 3.82,
-      "feels_like_c": 3.65,
-      "feels_like_f": 38.57,
-      "feels_like_market": 4,
-      "dew_point_c": -4.64,
-      "dew_point_f": 23.65,
-      "humidity_pct": 54.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 1.92,
-      "wind_speed_mph": 1.19,
-      "wind_gust_kmh": 2.94,
-      "wind_gust_mph": 1.83,
-      "wind_direction_deg": 312,
-      "wind_direction_cardinal": "NW",
-      "cloud_cover_pct": 0.0,
-      "pressure_hpa": 1016.0,
-      "visibility_km": 18.5,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-29T20:00",
       "date_local": "2026-11-29",
       "hour_local": "20:00",
@@ -414,7 +380,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5417,7 +5383,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 229,
+    "hours_count": 228,
     "reported_location": "Beijing, China"
   }
 }

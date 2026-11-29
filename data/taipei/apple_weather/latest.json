@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T11:48:12Z",
+  "scraped_at_utc": "2026-11-29T12:00:07Z",
   "city": "Taipei",
   "city_slug": "taipei",
   "station_icao": "RCSS",
@@ -18,20 +18,23 @@
     {
       "date": "2026-11-29",
       "unit": "C",
-      "highest_temperature": 18,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 17,
+      "highest_temperature_duration_hours": 4,
       "highest_temperature_hours": [
-        "19:00"
+        "20:00",
+        "21:00",
+        "22:00",
+        "23:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 18.2,
+      "highest_temperature_max_consecutive_hours": 4,
+      "highest_temperature_exact": 17.42,
       "highest_temperature_exact_hours": [
-        "19:00"
+        "21:00"
       ],
-      "highest_temperature_c": 18.2,
-      "highest_temperature_f": 64.76,
-      "consecutive_scrapes_with_same_high": 2,
-      "high_first_predicted_at_utc": "2026-11-29T10:00:06Z",
+      "highest_temperature_c": 17.42,
+      "highest_temperature_f": 63.36,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-11-29T12:00:07Z",
       "lowest_temperature": 17,
       "lowest_temperature_duration_hours": 4,
       "lowest_temperature_hours": [
@@ -41,25 +44,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 17.2,
-      "avg_temperature": 17.51,
-      "max_feels_like": 15,
+      "avg_temperature": 17.34,
+      "max_feels_like": 14,
       "min_feels_like": 14,
       "max_humidity_pct": 71.0,
-      "min_humidity_pct": 60.0,
-      "avg_humidity_pct": 67.4,
+      "min_humidity_pct": 68.0,
+      "avg_humidity_pct": 69.2,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 17.93,
-      "max_wind_speed_mph": 11.14,
-      "max_wind_gust_kmh": 35.97,
-      "max_wind_gust_mph": 22.35,
-      "avg_cloud_cover_pct": 38.8,
-      "avg_pressure_hpa": 1026.2,
+      "max_wind_speed_kmh": 16.79,
+      "max_wind_speed_mph": 10.43,
+      "max_wind_gust_kmh": 34.41,
+      "max_wind_gust_mph": 21.38,
+      "avg_cloud_cover_pct": 39.0,
+      "avg_pressure_hpa": 1026.1,
       "max_uv_index": 0.0,
-      "dominant_condition": "PartlyCloudy",
-      "hours_analyzed": 5
+      "dominant_condition": "MostlyCloudy",
+      "hours_analyzed": 4
     },
     {
       "date": "2026-11-30",
@@ -79,7 +82,7 @@
       ],
       "highest_temperature_c": 26.38,
       "highest_temperature_f": 79.48,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-29T05:00:06Z",
       "lowest_temperature": 15,
       "lowest_temperature_duration_hours": 2,
@@ -123,7 +126,7 @@
       ],
       "highest_temperature_c": 27.64,
       "highest_temperature_f": 81.75,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-11-29T10:00:06Z",
       "lowest_temperature": 15,
       "lowest_temperature_duration_hours": 2,
@@ -170,7 +173,7 @@
       ],
       "highest_temperature_c": 28.15,
       "highest_temperature_f": 82.67,
-      "consecutive_scrapes_with_same_high": 30,
+      "consecutive_scrapes_with_same_high": 31,
       "high_first_predicted_at_utc": "2026-11-28T06:00:06Z",
       "lowest_temperature": 18,
       "lowest_temperature_duration_hours": 3,
@@ -217,7 +220,7 @@
       ],
       "highest_temperature_c": 29.27,
       "highest_temperature_f": 84.69,
-      "consecutive_scrapes_with_same_high": 18,
+      "consecutive_scrapes_with_same_high": 19,
       "high_first_predicted_at_utc": "2026-11-28T18:00:07Z",
       "lowest_temperature": 18,
       "lowest_temperature_duration_hours": 2,
@@ -264,7 +267,7 @@
       ],
       "highest_temperature_c": 29.28,
       "highest_temperature_f": 84.7,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-29T09:00:06Z",
       "lowest_temperature": 23,
       "lowest_temperature_duration_hours": 6,
@@ -314,7 +317,7 @@
       ],
       "highest_temperature_c": 28.91,
       "highest_temperature_f": 84.04,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 21,
       "lowest_temperature_duration_hours": 5,
@@ -349,40 +352,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-29T19:00",
-      "date_local": "2026-11-29",
-      "hour_local": "19:00",
-      "time_utc": "2026-11-29T11:00:00Z",
-      "temperature_c": 18.2,
-      "temperature_f": 64.76,
-      "temperature_market": 18,
-      "temperature_market_raw": 18.2,
-      "feels_like_c": 14.58,
-      "feels_like_f": 58.24,
-      "feels_like_market": 15,
-      "dew_point_c": 10.31,
-      "dew_point_f": 50.56,
-      "humidity_pct": 60.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 17.93,
-      "wind_speed_mph": 11.14,
-      "wind_gust_kmh": 35.97,
-      "wind_gust_mph": 22.35,
-      "wind_direction_deg": 84,
-      "wind_direction_cardinal": "E",
-      "cloud_cover_pct": 38.0,
-      "pressure_hpa": 1026.6,
-      "visibility_km": 23.75,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "PartlyCloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-29T20:00",
       "date_local": "2026-11-29",
       "hour_local": "20:00",
@@ -413,7 +382,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -447,7 +416,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "PartlyCloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -481,7 +450,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -515,7 +484,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5416,7 +5385,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 229,
+    "hours_count": 228,
     "reported_location": "Taipei City, Taiwan"
   }
 }
