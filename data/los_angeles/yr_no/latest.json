@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-29T02:00:06Z",
+  "scraped_at_utc": "2026-11-29T03:00:06Z",
   "city": "Los Angeles",
   "city_slug": "los_angeles",
   "station_icao": "KLAX",
@@ -18,32 +18,32 @@
     {
       "date": "2026-11-28",
       "unit": "F",
-      "highest_temperature": 67,
+      "highest_temperature": 65,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "18:00"
+        "19:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 66.56,
+      "highest_temperature_exact": 65.12,
       "highest_temperature_exact_hours": [
-        "18:00"
+        "19:00"
       ],
-      "highest_temperature_c": 19.2,
-      "highest_temperature_f": 66.56,
+      "highest_temperature_c": 18.4,
+      "highest_temperature_f": 65.12,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-29T02:00:06Z",
+      "high_first_predicted_at_utc": "2026-11-29T03:00:06Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 58.64,
-      "avg_temperature": 62.57,
+      "avg_temperature": 61.77,
       "max_feels_like": null,
       "min_feels_like": null,
       "max_humidity_pct": 72.0,
       "min_humidity_pct": 61.5,
-      "avg_humidity_pct": 65.3,
+      "avg_humidity_pct": 66.0,
       "max_precip_prob_pct": null,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -52,11 +52,11 @@
       "max_wind_speed_mph": 5.82,
       "max_wind_gust_kmh": null,
       "max_wind_gust_mph": null,
-      "avg_cloud_cover_pct": 25.1,
-      "avg_pressure_hpa": 1014.4,
+      "avg_cloud_cover_pct": 30.1,
+      "avg_pressure_hpa": 1014.5,
       "max_uv_index": 0.0,
       "dominant_condition": "Clearsky Night",
-      "hours_analyzed": 6
+      "hours_analyzed": 5
     },
     {
       "date": "2026-11-29",
@@ -74,7 +74,7 @@
       ],
       "highest_temperature_c": 21.6,
       "highest_temperature_f": 70.88,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 54,
       "lowest_temperature_duration_hours": 2,
@@ -122,7 +122,7 @@
       ],
       "highest_temperature_c": 19.6,
       "highest_temperature_f": 67.28,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-29T02:00:06Z",
       "lowest_temperature": 60,
       "lowest_temperature_duration_hours": 1,
@@ -165,7 +165,7 @@
       ],
       "highest_temperature_c": 15.9,
       "highest_temperature_f": 60.62,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-11-28T20:00:07Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 9,
@@ -216,7 +216,7 @@
       ],
       "highest_temperature_c": 20.9,
       "highest_temperature_f": 69.62,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 5,
@@ -264,7 +264,7 @@
       ],
       "highest_temperature_c": 20.1,
       "highest_temperature_f": 68.18,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-29T00:00:07Z",
       "lowest_temperature": 57,
       "lowest_temperature_duration_hours": 1,
@@ -315,7 +315,7 @@
       ],
       "highest_temperature_c": 16.8,
       "highest_temperature_f": 62.24,
-      "consecutive_scrapes_with_same_high": 19,
+      "consecutive_scrapes_with_same_high": 20,
       "high_first_predicted_at_utc": "2026-11-28T08:00:06Z",
       "lowest_temperature": 57,
       "lowest_temperature_duration_hours": 1,
@@ -345,40 +345,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-11-28T18:00",
-      "date_local": "2026-11-28",
-      "hour_local": "18:00",
-      "time_utc": "2026-11-29T02:00:00Z",
-      "temperature_c": 19.2,
-      "temperature_f": 66.56,
-      "temperature_market": 67,
-      "temperature_market_raw": 66.56,
-      "feels_like_c": null,
-      "feels_like_f": null,
-      "feels_like_market": null,
-      "dew_point_c": 11.7,
-      "dew_point_f": 53.06,
-      "humidity_pct": 62.0,
-      "precip_prob_pct": null,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": null,
-      "wind_speed_kmh": 5.76,
-      "wind_speed_mph": 3.58,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "wind_direction_deg": 49,
-      "wind_direction_cardinal": "NE",
-      "cloud_cover_pct": 0.0,
-      "pressure_hpa": 1014.0,
-      "visibility_km": null,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clearsky Night",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-11-28T19:00",
       "date_local": "2026-11-28",
@@ -410,7 +376,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clearsky Night",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5447,7 +5413,7 @@
     }
   ],
   "extra_metadata": {
-    "updated_at": "2026-11-29T01:18:29Z",
+    "updated_at": "2026-11-29T01:19:21Z",
     "yr_web_coordinates": "33.9425,-118.4081"
   }
 }
