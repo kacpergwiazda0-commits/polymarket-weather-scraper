@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-30T14:00:06Z",
+  "scraped_at_utc": "2026-11-30T15:00:06Z",
   "city": "Lucknow",
   "city_slug": "lucknow",
   "station_icao": "VILK",
@@ -18,32 +18,32 @@
     {
       "date": "2026-11-30",
       "unit": "C",
-      "highest_temperature": 19,
+      "highest_temperature": 18,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "19:30"
+        "20:30"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 19.03,
+      "highest_temperature_exact": 18.03,
       "highest_temperature_exact_hours": [
-        "19:30"
+        "20:30"
       ],
-      "highest_temperature_c": 19.03,
-      "highest_temperature_f": 66.25,
+      "highest_temperature_c": 18.03,
+      "highest_temperature_f": 64.45,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-11-30T14:00:06Z",
+      "high_first_predicted_at_utc": "2026-11-30T15:00:06Z",
       "lowest_temperature": 15,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:30"
       ],
       "lowest_temperature_exact": 15.15,
-      "avg_temperature": 17.02,
-      "max_feels_like": 19,
+      "avg_temperature": 16.52,
+      "max_feels_like": 18,
       "min_feels_like": 14,
       "max_humidity_pct": 77.0,
-      "min_humidity_pct": 63.0,
-      "avg_humidity_pct": 70.2,
+      "min_humidity_pct": 66.0,
+      "avg_humidity_pct": 72.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -53,10 +53,10 @@
       "max_wind_gust_kmh": 7.44,
       "max_wind_gust_mph": 4.62,
       "avg_cloud_cover_pct": 0.2,
-      "avg_pressure_hpa": 1019.8,
+      "avg_pressure_hpa": 1019.9,
       "max_uv_index": 0.0,
       "dominant_condition": "Clear",
-      "hours_analyzed": 5
+      "hours_analyzed": 4
     },
     {
       "date": "2026-12-01",
@@ -73,7 +73,7 @@
       ],
       "highest_temperature_c": 25.63,
       "highest_temperature_f": 78.13,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-11-30T14:00:06Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 3,
@@ -121,7 +121,7 @@
       ],
       "highest_temperature_c": 25.38,
       "highest_temperature_f": 77.68,
-      "consecutive_scrapes_with_same_high": 20,
+      "consecutive_scrapes_with_same_high": 21,
       "high_first_predicted_at_utc": "2026-11-29T19:00:06Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 3,
@@ -169,7 +169,7 @@
       ],
       "highest_temperature_c": 25.44,
       "highest_temperature_f": 77.79,
-      "consecutive_scrapes_with_same_high": 29,
+      "consecutive_scrapes_with_same_high": 30,
       "high_first_predicted_at_utc": "2026-11-29T10:00:06Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 1,
@@ -213,7 +213,7 @@
       ],
       "highest_temperature_c": 24.62,
       "highest_temperature_f": 76.32,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-30T11:00:07Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 2,
@@ -259,7 +259,7 @@
       ],
       "highest_temperature_c": 24.23,
       "highest_temperature_f": 75.61,
-      "consecutive_scrapes_with_same_high": 10,
+      "consecutive_scrapes_with_same_high": 11,
       "high_first_predicted_at_utc": "2026-11-30T05:00:06Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 2,
@@ -305,7 +305,7 @@
       ],
       "highest_temperature_c": 25.29,
       "highest_temperature_f": 77.52,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-11-30T12:00:08Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 1,
@@ -335,40 +335,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-11-30T19:30",
-      "date_local": "2026-11-30",
-      "hour_local": "19:30",
-      "time_utc": "2026-11-30T14:00:00Z",
-      "temperature_c": 19.03,
-      "temperature_f": 66.25,
-      "temperature_market": 19,
-      "temperature_market_raw": 19.03,
-      "feels_like_c": 18.55,
-      "feels_like_f": 65.39,
-      "feels_like_market": 19,
-      "dew_point_c": 11.82,
-      "dew_point_f": 53.28,
-      "humidity_pct": 63.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 3.08,
-      "wind_speed_mph": 1.91,
-      "wind_gust_kmh": 6.46,
-      "wind_gust_mph": 4.01,
-      "wind_direction_deg": 314,
-      "wind_direction_cardinal": "NW",
-      "cloud_cover_pct": 0.0,
-      "pressure_hpa": 1019.6,
-      "visibility_km": 13.74,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-11-30T20:30",
       "date_local": "2026-11-30",
@@ -400,7 +366,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5403,7 +5369,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 229,
+    "hours_count": 228,
     "reported_location": "Lucknow, India"
   }
 }

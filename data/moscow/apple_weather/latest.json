@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-11-30T14:00:06Z",
+  "scraped_at_utc": "2026-11-30T15:00:06Z",
   "city": "Moscow",
   "city_slug": "moscow",
   "station_icao": "UUWW",
@@ -18,20 +18,22 @@
     {
       "date": "2026-11-30",
       "unit": "C",
-      "highest_temperature": -5,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": -6,
+      "highest_temperature_duration_hours": 3,
       "highest_temperature_hours": [
-        "17:00"
+        "18:00",
+        "19:00",
+        "20:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": -5.11,
+      "highest_temperature_max_consecutive_hours": 3,
+      "highest_temperature_exact": -5.57,
       "highest_temperature_exact_hours": [
-        "17:00"
+        "18:00"
       ],
-      "highest_temperature_c": -5.11,
-      "highest_temperature_f": 22.8,
-      "consecutive_scrapes_with_same_high": 2,
-      "high_first_predicted_at_utc": "2026-11-30T13:17:53Z",
+      "highest_temperature_c": -5.57,
+      "highest_temperature_f": 21.97,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-11-30T15:00:06Z",
       "lowest_temperature": -7,
       "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
@@ -40,12 +42,12 @@
         "23:00"
       ],
       "lowest_temperature_exact": -6.86,
-      "avg_temperature": -6.21,
+      "avg_temperature": -6.4,
       "max_feels_like": -8,
       "min_feels_like": -9,
       "max_humidity_pct": 89.0,
-      "min_humidity_pct": 84.0,
-      "avg_humidity_pct": 87.0,
+      "min_humidity_pct": 86.0,
+      "avg_humidity_pct": 87.5,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -54,11 +56,11 @@
       "max_wind_speed_mph": 7.11,
       "max_wind_gust_kmh": 25.68,
       "max_wind_gust_mph": 15.96,
-      "avg_cloud_cover_pct": 93.7,
-      "avg_pressure_hpa": 1037.1,
+      "avg_cloud_cover_pct": 96.5,
+      "avg_pressure_hpa": 1037.0,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 7
+      "hours_analyzed": 6
     },
     {
       "date": "2026-12-01",
@@ -80,7 +82,7 @@
       ],
       "highest_temperature_c": -3.8,
       "highest_temperature_f": 25.16,
-      "consecutive_scrapes_with_same_high": 25,
+      "consecutive_scrapes_with_same_high": 26,
       "high_first_predicted_at_utc": "2026-11-29T14:00:07Z",
       "lowest_temperature": -8,
       "lowest_temperature_duration_hours": 5,
@@ -131,7 +133,7 @@
       ],
       "highest_temperature_c": -3.58,
       "highest_temperature_f": 25.56,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-30T11:00:07Z",
       "lowest_temperature": -7,
       "lowest_temperature_duration_hours": 3,
@@ -176,7 +178,7 @@
       ],
       "highest_temperature_c": -5.45,
       "highest_temperature_f": 22.19,
-      "consecutive_scrapes_with_same_high": 10,
+      "consecutive_scrapes_with_same_high": 11,
       "high_first_predicted_at_utc": "2026-11-30T05:00:06Z",
       "lowest_temperature": -8,
       "lowest_temperature_duration_hours": 6,
@@ -224,7 +226,7 @@
       ],
       "highest_temperature_c": -3.41,
       "highest_temperature_f": 25.86,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-11-30T11:00:07Z",
       "lowest_temperature": -7,
       "lowest_temperature_duration_hours": 6,
@@ -276,7 +278,7 @@
       ],
       "highest_temperature_c": -4.04,
       "highest_temperature_f": 24.73,
-      "consecutive_scrapes_with_same_high": 6,
+      "consecutive_scrapes_with_same_high": 7,
       "high_first_predicted_at_utc": "2026-11-30T09:00:06Z",
       "lowest_temperature": -7,
       "lowest_temperature_duration_hours": 8,
@@ -329,7 +331,7 @@
       ],
       "highest_temperature_c": -6.21,
       "highest_temperature_f": 20.82,
-      "consecutive_scrapes_with_same_high": 6,
+      "consecutive_scrapes_with_same_high": 7,
       "high_first_predicted_at_utc": "2026-11-30T09:00:06Z",
       "lowest_temperature": -9,
       "lowest_temperature_duration_hours": 7,
@@ -366,40 +368,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-11-30T17:00",
-      "date_local": "2026-11-30",
-      "hour_local": "17:00",
-      "time_utc": "2026-11-30T14:00:00Z",
-      "temperature_c": -5.11,
-      "temperature_f": 22.8,
-      "temperature_market": -5,
-      "temperature_market_raw": -5.11,
-      "feels_like_c": -8.29,
-      "feels_like_f": 17.08,
-      "feels_like_market": -8,
-      "dew_point_c": -7.39,
-      "dew_point_f": 18.7,
-      "humidity_pct": 84.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 11.28,
-      "wind_speed_mph": 7.01,
-      "wind_gust_kmh": 24.81,
-      "wind_gust_mph": 15.42,
-      "wind_direction_deg": 269,
-      "wind_direction_cardinal": "W",
-      "cloud_cover_pct": 77.0,
-      "pressure_hpa": 1037.5,
-      "visibility_km": 33.55,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyCloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-11-30T18:00",
       "date_local": "2026-11-30",
       "hour_local": "18:00",
@@ -430,7 +398,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -464,7 +432,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -498,7 +466,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5501,7 +5469,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 231,
+    "hours_count": 230,
     "reported_location": "Moscow, Russia"
   }
 }
