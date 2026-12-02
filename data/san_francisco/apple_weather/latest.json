@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-01T23:44:19Z",
+  "scraped_at_utc": "2026-12-02T00:00:07Z",
   "city": "San Francisco",
   "city_slug": "san_francisco",
   "station_icao": "KSFO",
@@ -18,20 +18,20 @@
     {
       "date": "2026-12-01",
       "unit": "F",
-      "highest_temperature": 63,
+      "highest_temperature": 61,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "15:00"
+        "16:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 62.65,
+      "highest_temperature_exact": 60.53,
       "highest_temperature_exact_hours": [
-        "15:00"
+        "16:00"
       ],
-      "highest_temperature_c": 17.03,
-      "highest_temperature_f": 62.65,
+      "highest_temperature_c": 15.85,
+      "highest_temperature_f": 60.53,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
+      "high_first_predicted_at_utc": "2026-12-02T00:00:07Z",
       "lowest_temperature": 55,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,12 +39,12 @@
         "23:00"
       ],
       "lowest_temperature_exact": 54.75,
-      "avg_temperature": 57.3,
-      "max_feels_like": 68,
+      "avg_temperature": 56.63,
+      "max_feels_like": 64,
       "min_feels_like": 49,
       "max_humidity_pct": 82.0,
-      "min_humidity_pct": 70.0,
-      "avg_humidity_pct": 78.8,
+      "min_humidity_pct": 72.0,
+      "avg_humidity_pct": 79.9,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -53,11 +53,11 @@
       "max_wind_speed_mph": 7.81,
       "max_wind_gust_kmh": 24.92,
       "max_wind_gust_mph": 15.48,
-      "avg_cloud_cover_pct": 2.0,
-      "avg_pressure_hpa": 1003.7,
-      "max_uv_index": 1.0,
+      "avg_cloud_cover_pct": 1.1,
+      "avg_pressure_hpa": 1003.8,
+      "max_uv_index": 0.0,
       "dominant_condition": "Clear",
-      "hours_analyzed": 9
+      "hours_analyzed": 8
     },
     {
       "date": "2026-12-02",
@@ -74,7 +74,7 @@
       ],
       "highest_temperature_c": 17.74,
       "highest_temperature_f": 63.93,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 51,
       "lowest_temperature_duration_hours": 2,
@@ -120,7 +120,7 @@
       ],
       "highest_temperature_c": 13.94,
       "highest_temperature_f": 57.09,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 51,
       "lowest_temperature_duration_hours": 2,
@@ -167,7 +167,7 @@
       ],
       "highest_temperature_c": 13.6,
       "highest_temperature_f": 56.48,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 48,
       "lowest_temperature_duration_hours": 1,
@@ -212,7 +212,7 @@
       ],
       "highest_temperature_c": 16.26,
       "highest_temperature_f": 61.27,
-      "consecutive_scrapes_with_same_high": 10,
+      "consecutive_scrapes_with_same_high": 11,
       "high_first_predicted_at_utc": "2026-12-01T06:00:07Z",
       "lowest_temperature": 45,
       "lowest_temperature_duration_hours": 2,
@@ -258,7 +258,7 @@
       ],
       "highest_temperature_c": 12.88,
       "highest_temperature_f": 55.18,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 46,
       "lowest_temperature_duration_hours": 3,
@@ -303,7 +303,7 @@
       ],
       "highest_temperature_c": 13.66,
       "highest_temperature_f": 56.59,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-01T09:00:08Z",
       "lowest_temperature": 45,
       "lowest_temperature_duration_hours": 7,
@@ -340,40 +340,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-01T15:00",
-      "date_local": "2026-12-01",
-      "hour_local": "15:00",
-      "time_utc": "2026-12-01T23:00:00Z",
-      "temperature_c": 17.03,
-      "temperature_f": 62.65,
-      "temperature_market": 63,
-      "temperature_market_raw": 62.65,
-      "feels_like_c": 20.26,
-      "feels_like_f": 68.47,
-      "feels_like_market": 68,
-      "dew_point_c": 11.52,
-      "dew_point_f": 52.74,
-      "humidity_pct": 70.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 1.05,
-      "wind_speed_mph": 0.65,
-      "wind_gust_kmh": 6.07,
-      "wind_gust_mph": 3.77,
-      "wind_direction_deg": 90,
-      "wind_direction_cardinal": "E",
-      "cloud_cover_pct": 9.0,
-      "pressure_hpa": 1003.1,
-      "visibility_km": 26.09,
-      "uv_index": 1.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-01T16:00",
       "date_local": "2026-12-01",
       "hour_local": "16:00",
@@ -404,7 +370,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5543,7 +5509,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 233,
+    "hours_count": 232,
     "reported_location": "San Francisco, CA"
   }
 }

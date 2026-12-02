@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-01T23:44:19Z",
+  "scraped_at_utc": "2026-12-02T00:00:07Z",
   "city": "Dallas",
   "city_slug": "dallas",
   "station_icao": "KDAL",
@@ -18,32 +18,32 @@
     {
       "date": "2026-12-01",
       "unit": "F",
-      "highest_temperature": 70,
+      "highest_temperature": 64,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "17:00"
+        "18:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 70.16,
+      "highest_temperature_exact": 64.36,
       "highest_temperature_exact_hours": [
-        "17:00"
+        "18:00"
       ],
-      "highest_temperature_c": 21.2,
-      "highest_temperature_f": 70.16,
-      "consecutive_scrapes_with_same_high": 5,
-      "high_first_predicted_at_utc": "2026-12-01T11:00:06Z",
+      "highest_temperature_c": 17.98,
+      "highest_temperature_f": 64.36,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-12-02T00:00:07Z",
       "lowest_temperature": 57,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 57.42,
-      "avg_temperature": 61.9,
-      "max_feels_like": 68,
+      "avg_temperature": 60.52,
+      "max_feels_like": 62,
       "min_feels_like": 55,
       "max_humidity_pct": 78.0,
-      "min_humidity_pct": 46.0,
-      "avg_humidity_pct": 67.4,
+      "min_humidity_pct": 63.0,
+      "avg_humidity_pct": 71.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -52,11 +52,11 @@
       "max_wind_speed_mph": 7.0,
       "max_wind_gust_kmh": 28.14,
       "max_wind_gust_mph": 17.49,
-      "avg_cloud_cover_pct": 93.9,
+      "avg_cloud_cover_pct": 98.5,
       "avg_pressure_hpa": 1015.9,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 7
+      "hours_analyzed": 6
     },
     {
       "date": "2026-12-02",
@@ -74,7 +74,7 @@
       ],
       "highest_temperature_c": 22.49,
       "highest_temperature_f": 72.48,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 54,
       "lowest_temperature_duration_hours": 2,
@@ -118,7 +118,7 @@
       ],
       "highest_temperature_c": 23.05,
       "highest_temperature_f": 73.49,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 60,
       "lowest_temperature_duration_hours": 5,
@@ -165,7 +165,7 @@
       ],
       "highest_temperature_c": 22.5,
       "highest_temperature_f": 72.5,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 54,
       "lowest_temperature_duration_hours": 2,
@@ -210,7 +210,7 @@
       ],
       "highest_temperature_c": 21.55,
       "highest_temperature_f": 70.79,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 55,
       "lowest_temperature_duration_hours": 1,
@@ -254,7 +254,7 @@
       ],
       "highest_temperature_c": 22.04,
       "highest_temperature_f": 71.67,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 53,
       "lowest_temperature_duration_hours": 1,
@@ -299,7 +299,7 @@
       ],
       "highest_temperature_c": 12.82,
       "highest_temperature_f": 55.08,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 46,
       "lowest_temperature_duration_hours": 1,
@@ -329,40 +329,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-12-01T17:00",
-      "date_local": "2026-12-01",
-      "hour_local": "17:00",
-      "time_utc": "2026-12-01T23:00:00Z",
-      "temperature_c": 21.2,
-      "temperature_f": 70.16,
-      "temperature_market": 70,
-      "temperature_market_raw": 70.16,
-      "feels_like_c": 20.08,
-      "feels_like_f": 68.14,
-      "feels_like_market": 68,
-      "dew_point_c": 9.12,
-      "dew_point_f": 48.42,
-      "humidity_pct": 46.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 10.03,
-      "wind_speed_mph": 6.23,
-      "wind_gust_kmh": 18.37,
-      "wind_gust_mph": 11.41,
-      "wind_direction_deg": 182,
-      "wind_direction_cardinal": "S",
-      "cloud_cover_pct": 66.0,
-      "pressure_hpa": 1015.3,
-      "visibility_km": 34.29,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyCloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-12-01T18:00",
       "date_local": "2026-12-01",
@@ -394,7 +360,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5465,7 +5431,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 231,
+    "hours_count": 230,
     "reported_location": "Dallas, TX"
   }
 }

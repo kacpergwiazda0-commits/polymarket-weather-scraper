@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-01T23:44:19Z",
+  "scraped_at_utc": "2026-12-02T00:00:07Z",
   "city": "Denver",
   "city_slug": "denver",
   "station_icao": "KBKF",
@@ -18,32 +18,32 @@
     {
       "date": "2026-12-01",
       "unit": "F",
-      "highest_temperature": 55,
+      "highest_temperature": 49,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "16:00"
+        "17:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 55.47,
+      "highest_temperature_exact": 49.48,
       "highest_temperature_exact_hours": [
-        "16:00"
+        "17:00"
       ],
-      "highest_temperature_c": 13.04,
-      "highest_temperature_f": 55.47,
+      "highest_temperature_c": 9.71,
+      "highest_temperature_f": 49.48,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
+      "high_first_predicted_at_utc": "2026-12-02T00:00:07Z",
       "lowest_temperature": 37,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 36.99,
-      "avg_temperature": 43.9,
-      "max_feels_like": 55,
+      "avg_temperature": 42.24,
+      "max_feels_like": 47,
       "min_feels_like": 35,
       "max_humidity_pct": 56.0,
-      "min_humidity_pct": 29.0,
-      "avg_humidity_pct": 45.5,
+      "min_humidity_pct": 37.0,
+      "avg_humidity_pct": 47.9,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -52,11 +52,11 @@
       "max_wind_speed_mph": 5.07,
       "max_wind_gust_kmh": 12.07,
       "max_wind_gust_mph": 7.5,
-      "avg_cloud_cover_pct": 44.1,
-      "avg_pressure_hpa": 1006.4,
+      "avg_cloud_cover_pct": 45.7,
+      "avg_pressure_hpa": 1006.5,
       "max_uv_index": 0.0,
       "dominant_condition": "MostlyClear",
-      "hours_analyzed": 8
+      "hours_analyzed": 7
     },
     {
       "date": "2026-12-02",
@@ -75,7 +75,7 @@
       ],
       "highest_temperature_c": 11.94,
       "highest_temperature_f": 53.49,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 35,
       "lowest_temperature_duration_hours": 3,
@@ -120,7 +120,7 @@
       ],
       "highest_temperature_c": 5.29,
       "highest_temperature_f": 41.52,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 34,
       "lowest_temperature_duration_hours": 4,
@@ -166,7 +166,7 @@
       ],
       "highest_temperature_c": 8.63,
       "highest_temperature_f": 47.53,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 31,
       "lowest_temperature_duration_hours": 2,
@@ -210,7 +210,7 @@
       ],
       "highest_temperature_c": 4.88,
       "highest_temperature_f": 40.78,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 29,
       "lowest_temperature_duration_hours": 2,
@@ -255,7 +255,7 @@
       ],
       "highest_temperature_c": 1.51,
       "highest_temperature_f": 34.72,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-01T12:00:07Z",
       "lowest_temperature": 28,
       "lowest_temperature_duration_hours": 1,
@@ -298,7 +298,7 @@
       ],
       "highest_temperature_c": 1.47,
       "highest_temperature_f": 34.65,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 23,
       "lowest_temperature_duration_hours": 1,
@@ -328,40 +328,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-12-01T16:00",
-      "date_local": "2026-12-01",
-      "hour_local": "16:00",
-      "time_utc": "2026-12-01T23:00:00Z",
-      "temperature_c": 13.04,
-      "temperature_f": 55.47,
-      "temperature_market": 55,
-      "temperature_market_raw": 55.47,
-      "feels_like_c": 12.7,
-      "feels_like_f": 54.86,
-      "feels_like_market": 55,
-      "dew_point_c": -4.6,
-      "dew_point_f": 23.72,
-      "humidity_pct": 29.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 5.99,
-      "wind_speed_mph": 3.72,
-      "wind_gust_kmh": 11.28,
-      "wind_gust_mph": 7.01,
-      "wind_direction_deg": 2,
-      "wind_direction_cardinal": "N",
-      "cloud_cover_pct": 33.0,
-      "pressure_hpa": 1005.5,
-      "visibility_km": 59.63,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyClear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-12-01T17:00",
       "date_local": "2026-12-01",
@@ -393,7 +359,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5498,7 +5464,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 232,
+    "hours_count": 231,
     "reported_location": "Denver, CO"
   }
 }

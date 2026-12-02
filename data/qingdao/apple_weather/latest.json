@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-01T23:44:19Z",
+  "scraped_at_utc": "2026-12-02T00:00:07Z",
   "city": "Qingdao",
   "city_slug": "qingdao",
   "station_icao": "ZSQD",
@@ -32,17 +32,21 @@
       ],
       "highest_temperature_c": 15.96,
       "highest_temperature_f": 60.73,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-01T08:00:06Z",
-      "lowest_temperature": 12,
-      "lowest_temperature_duration_hours": 1,
+      "lowest_temperature": 13,
+      "lowest_temperature_duration_hours": 5,
       "lowest_temperature_hours": [
-        "07:00"
+        "08:00",
+        "20:00",
+        "21:00",
+        "22:00",
+        "23:00"
       ],
-      "lowest_temperature_exact": 12.44,
-      "avg_temperature": 14.18,
+      "lowest_temperature_exact": 12.58,
+      "avg_temperature": 14.29,
       "max_feels_like": 16,
-      "min_feels_like": 10,
+      "min_feels_like": 12,
       "max_humidity_pct": 90.0,
       "min_humidity_pct": 75.0,
       "avg_humidity_pct": 81.4,
@@ -50,15 +54,15 @@
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 12.25,
-      "max_wind_speed_mph": 7.61,
-      "max_wind_gust_kmh": 24.69,
-      "max_wind_gust_mph": 15.34,
-      "avg_cloud_cover_pct": 70.6,
-      "avg_pressure_hpa": 1021.3,
+      "max_wind_speed_kmh": 11.27,
+      "max_wind_speed_mph": 7.0,
+      "max_wind_gust_kmh": 24.52,
+      "max_wind_gust_mph": 15.24,
+      "avg_cloud_cover_pct": 69.5,
+      "avg_pressure_hpa": 1021.2,
       "max_uv_index": 2.0,
       "dominant_condition": "MostlyCloudy",
-      "hours_analyzed": 17
+      "hours_analyzed": 16
     },
     {
       "date": "2026-12-03",
@@ -79,7 +83,7 @@
       ],
       "highest_temperature_c": 12.48,
       "highest_temperature_f": 54.46,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 1,
@@ -130,7 +134,7 @@
       ],
       "highest_temperature_c": 14.23,
       "highest_temperature_f": 57.61,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-01T13:00:07Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 3,
@@ -177,7 +181,7 @@
       ],
       "highest_temperature_c": 15.69,
       "highest_temperature_f": 60.24,
-      "consecutive_scrapes_with_same_high": 10,
+      "consecutive_scrapes_with_same_high": 11,
       "high_first_predicted_at_utc": "2026-12-01T06:00:07Z",
       "lowest_temperature": 10,
       "lowest_temperature_duration_hours": 1,
@@ -225,7 +229,7 @@
       ],
       "highest_temperature_c": 10.83,
       "highest_temperature_f": 51.49,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-01T13:00:07Z",
       "lowest_temperature": 6,
       "lowest_temperature_duration_hours": 1,
@@ -269,7 +273,7 @@
       ],
       "highest_temperature_c": 7.61,
       "highest_temperature_f": 45.7,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-01T13:00:07Z",
       "lowest_temperature": 3,
       "lowest_temperature_duration_hours": 2,
@@ -315,7 +319,7 @@
       ],
       "highest_temperature_c": 5.85,
       "highest_temperature_f": 42.53,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 2,
       "lowest_temperature_duration_hours": 6,
@@ -351,40 +355,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-02T07:00",
-      "date_local": "2026-12-02",
-      "hour_local": "07:00",
-      "time_utc": "2026-12-01T23:00:00Z",
-      "temperature_c": 12.44,
-      "temperature_f": 54.39,
-      "temperature_market": 12,
-      "temperature_market_raw": 12.44,
-      "feels_like_c": 10.08,
-      "feels_like_f": 50.14,
-      "feels_like_market": 10,
-      "dew_point_c": 9.27,
-      "dew_point_f": 48.69,
-      "humidity_pct": 81.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 12.25,
-      "wind_speed_mph": 7.61,
-      "wind_gust_kmh": 24.69,
-      "wind_gust_mph": 15.34,
-      "wind_direction_deg": 111,
-      "wind_direction_cardinal": "ESE",
-      "cloud_cover_pct": 88.0,
-      "pressure_hpa": 1023.9,
-      "visibility_km": 17.12,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": false,
-      "is_daily_low_hour": true
-    },
-    {
       "time_local": "2026-12-02T08:00",
       "date_local": "2026-12-02",
       "hour_local": "08:00",
@@ -416,7 +386,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-02T09:00",
@@ -824,7 +794,7 @@
       "air_quality_index": null,
       "condition": "PartlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-02T21:00",
@@ -858,7 +828,7 @@
       "air_quality_index": null,
       "condition": "PartlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-02T22:00",
@@ -892,7 +862,7 @@
       "air_quality_index": null,
       "condition": "PartlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-02T23:00",
@@ -926,7 +896,7 @@
       "air_quality_index": null,
       "condition": "PartlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T00:00",
@@ -5826,7 +5796,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 241,
+    "hours_count": 240,
     "reported_location": "Qingdao, China"
   }
 }
