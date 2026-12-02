@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-02T01:00:06Z",
+  "scraped_at_utc": "2026-12-02T02:00:07Z",
   "city": "London",
   "city_slug": "london",
   "station_icao": "EGLC",
@@ -19,9 +19,8 @@
       "date": "2026-12-02",
       "unit": "C",
       "highest_temperature": 13,
-      "highest_temperature_duration_hours": 13,
+      "highest_temperature_duration_hours": 12,
       "highest_temperature_hours": [
-        "01:00",
         "02:00",
         "03:00",
         "04:00",
@@ -35,10 +34,9 @@
         "12:00",
         "13:00"
       ],
-      "highest_temperature_max_consecutive_hours": 13,
+      "highest_temperature_max_consecutive_hours": 12,
       "highest_temperature_exact": 13.0,
       "highest_temperature_exact_hours": [
-        "01:00",
         "02:00",
         "03:00",
         "04:00",
@@ -54,7 +52,7 @@
       ],
       "highest_temperature_c": 13.0,
       "highest_temperature_f": 55.4,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-02T01:00:06Z",
       "lowest_temperature": 9,
       "lowest_temperature_duration_hours": 2,
@@ -63,25 +61,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 9.0,
-      "avg_temperature": 11.83,
+      "avg_temperature": 11.77,
       "max_feels_like": 11,
       "min_feels_like": 4,
       "max_humidity_pct": 100.0,
       "min_humidity_pct": 88.0,
       "avg_humidity_pct": 95.2,
       "max_precip_prob_pct": 88.0,
-      "total_precip_mm": 1.05,
-      "total_rain_mm": 1.05,
+      "total_precip_mm": 0.99,
+      "total_rain_mm": 0.99,
       "total_snow_cm": 0.0,
       "max_wind_speed_kmh": 18.0,
       "max_wind_speed_mph": 11.18,
       "max_wind_gust_kmh": 47.0,
       "max_wind_gust_mph": 29.2,
-      "avg_cloud_cover_pct": 94.0,
-      "avg_pressure_hpa": 1022.6,
+      "avg_cloud_cover_pct": 94.1,
+      "avg_pressure_hpa": 1022.7,
       "max_uv_index": 0.0,
       "dominant_condition": "Light rain",
-      "hours_analyzed": 23
+      "hours_analyzed": 22
     },
     {
       "date": "2026-12-03",
@@ -108,7 +106,7 @@
       ],
       "highest_temperature_c": 11.0,
       "highest_temperature_f": 51.8,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-01T10:00:10Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 1,
@@ -155,7 +153,7 @@
       ],
       "highest_temperature_c": 11.0,
       "highest_temperature_f": 51.8,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-02T00:00:07Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 7,
@@ -220,7 +218,7 @@
       ],
       "highest_temperature_c": 9.0,
       "highest_temperature_f": 48.2,
-      "consecutive_scrapes_with_same_high": 17,
+      "consecutive_scrapes_with_same_high": 18,
       "high_first_predicted_at_utc": "2026-11-30T21:00:07Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 15,
@@ -289,7 +287,7 @@
       ],
       "highest_temperature_c": 9.0,
       "highest_temperature_f": 48.2,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-01T23:44:19Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 1,
@@ -342,7 +340,7 @@
       ],
       "highest_temperature_c": 7.0,
       "highest_temperature_f": 44.6,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-01T10:00:10Z",
       "lowest_temperature": 4,
       "lowest_temperature_duration_hours": 2,
@@ -400,7 +398,7 @@
       ],
       "highest_temperature_c": 8.0,
       "highest_temperature_f": 46.4,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-02T00:00:07Z",
       "lowest_temperature": 4,
       "lowest_temperature_duration_hours": 5,
@@ -435,10 +433,10 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-02T01:00",
+      "time_local": "2026-12-02T02:00",
       "date_local": "2026-12-02",
-      "hour_local": "01:00",
-      "time_utc": "2026-12-02T01:00:00Z",
+      "hour_local": "02:00",
+      "time_utc": "2026-12-02T02:00:00Z",
       "temperature_c": 13.0,
       "temperature_f": 55.4,
       "temperature_market": 13,
@@ -459,46 +457,12 @@
       "wind_gust_mph": 29.2,
       "wind_direction_deg": 208,
       "wind_direction_cardinal": "SSW",
-      "cloud_cover_pct": 83.0,
+      "cloud_cover_pct": 85.0,
       "pressure_hpa": 1019.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 49,
+      "air_quality_index": 54,
       "condition": "Mostly cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
-      "time_local": "2026-12-02T02:00",
-      "date_local": "2026-12-02",
-      "hour_local": "02:00",
-      "time_utc": "2026-12-02T02:00:00Z",
-      "temperature_c": 13.0,
-      "temperature_f": 55.4,
-      "temperature_market": 13,
-      "temperature_market_raw": 13.0,
-      "feels_like_c": 8.0,
-      "feels_like_f": 46.4,
-      "feels_like_market": 8,
-      "dew_point_c": 12.0,
-      "dew_point_f": 53.6,
-      "humidity_pct": 94.0,
-      "precip_prob_pct": 18.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 18.0,
-      "wind_speed_mph": 11.18,
-      "wind_gust_kmh": 46.0,
-      "wind_gust_mph": 28.58,
-      "wind_direction_deg": 209,
-      "wind_direction_cardinal": "SSW",
-      "cloud_cover_pct": 94.0,
-      "pressure_hpa": 1019.0,
-      "visibility_km": 20.0,
-      "uv_index": 0.0,
-      "air_quality_index": 44,
-      "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
@@ -517,9 +481,9 @@
       "dew_point_c": 12.0,
       "dew_point_f": 53.6,
       "humidity_pct": 94.0,
-      "precip_prob_pct": 40.0,
-      "precip_mm": 0.02,
-      "rain_mm": 0.02,
+      "precip_prob_pct": 4.0,
+      "precip_mm": 0.0,
+      "rain_mm": 0.0,
       "snow_cm": 0.0,
       "wind_speed_kmh": 18.0,
       "wind_speed_mph": 11.18,
@@ -531,8 +495,8 @@
       "pressure_hpa": 1019.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 57,
-      "condition": "Light rain",
+      "air_quality_index": 48,
+      "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
@@ -552,8 +516,8 @@
       "dew_point_f": 51.8,
       "humidity_pct": 88.0,
       "precip_prob_pct": 35.0,
-      "precip_mm": 0.06,
-      "rain_mm": 0.06,
+      "precip_mm": 0.01,
+      "rain_mm": 0.01,
       "snow_cm": 0.0,
       "wind_speed_kmh": 18.0,
       "wind_speed_mph": 11.18,
@@ -565,7 +529,7 @@
       "pressure_hpa": 1019.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 60,
+      "air_quality_index": 50,
       "condition": "Light rain",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -585,9 +549,9 @@
       "dew_point_c": 11.0,
       "dew_point_f": 51.8,
       "humidity_pct": 88.0,
-      "precip_prob_pct": 6.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
+      "precip_prob_pct": 35.0,
+      "precip_mm": 0.01,
+      "rain_mm": 0.01,
       "snow_cm": 0.0,
       "wind_speed_kmh": 18.0,
       "wind_speed_mph": 11.18,
@@ -599,8 +563,8 @@
       "pressure_hpa": 1020.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 55,
-      "condition": "Cloudy",
+      "air_quality_index": 53,
+      "condition": "Light rain",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
@@ -633,7 +597,7 @@
       "pressure_hpa": 1020.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 0,
+      "air_quality_index": 55,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -667,7 +631,7 @@
       "pressure_hpa": 1020.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 0,
+      "air_quality_index": 62,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1279,7 +1243,7 @@
       "pressure_hpa": 1029.0,
       "visibility_km": 5.0,
       "uv_index": 0.0,
-      "air_quality_index": 28,
+      "air_quality_index": 0,
       "condition": "Light rain",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1313,7 +1277,7 @@
       "pressure_hpa": 1030.0,
       "visibility_km": 7.0,
       "uv_index": 0.0,
-      "air_quality_index": 28,
+      "air_quality_index": 31,
       "condition": "Light rain",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1381,7 +1345,7 @@
       "pressure_hpa": 1030.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 30,
+      "air_quality_index": 31,
       "condition": "Light rain",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1415,7 +1379,7 @@
       "pressure_hpa": 1030.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 31,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1449,7 +1413,7 @@
       "pressure_hpa": 1031.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 32,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1483,7 +1447,7 @@
       "pressure_hpa": 1032.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 33,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1517,7 +1481,7 @@
       "pressure_hpa": 1032.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 34,
+      "air_quality_index": 29,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1551,7 +1515,7 @@
       "pressure_hpa": 1033.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 35,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1585,7 +1549,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 37,
+      "air_quality_index": 31,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1619,7 +1583,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 30.0,
       "uv_index": 0.0,
-      "air_quality_index": 37,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1653,7 +1617,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 39,
+      "air_quality_index": 31,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1687,7 +1651,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 39,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1721,7 +1685,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 41,
+      "air_quality_index": 30,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1755,7 +1719,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 41,
+      "air_quality_index": 31,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1789,7 +1753,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 43,
+      "air_quality_index": 33,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1823,7 +1787,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 45,
+      "air_quality_index": 33,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1857,7 +1821,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 47,
+      "air_quality_index": 35,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -1891,7 +1855,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 48,
+      "air_quality_index": 36,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1925,7 +1889,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 49,
+      "air_quality_index": 38,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1959,7 +1923,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 50,
+      "air_quality_index": 40,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -1993,7 +1957,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 51,
+      "air_quality_index": 43,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2027,7 +1991,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 51,
+      "air_quality_index": 46,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2061,7 +2025,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 51,
+      "air_quality_index": 49,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2095,7 +2059,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 52,
+      "air_quality_index": 51,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2197,7 +2161,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 53,
+      "air_quality_index": 54,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2231,7 +2195,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 54,
+      "air_quality_index": 55,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2265,7 +2229,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 55,
+      "air_quality_index": 56,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2299,7 +2263,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 56,
+      "air_quality_index": 57,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2333,7 +2297,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 1.0,
       "uv_index": 0.0,
-      "air_quality_index": 56,
+      "air_quality_index": 59,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2367,7 +2331,7 @@
       "pressure_hpa": 1038.0,
       "visibility_km": 0.3,
       "uv_index": 0.0,
-      "air_quality_index": 57,
+      "air_quality_index": 60,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2401,7 +2365,7 @@
       "pressure_hpa": 1038.0,
       "visibility_km": 0.4,
       "uv_index": 0.0,
-      "air_quality_index": 57,
+      "air_quality_index": 61,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2435,7 +2399,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 1.0,
       "uv_index": 0.0,
-      "air_quality_index": 58,
+      "air_quality_index": 63,
       "condition": "Mostly cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2469,7 +2433,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 58,
+      "air_quality_index": 64,
       "condition": "Mostly cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2503,7 +2467,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 59,
+      "air_quality_index": 64,
       "condition": "Mostly cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -2537,7 +2501,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 58,
+      "air_quality_index": 65,
       "condition": "Mostly cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -2571,7 +2535,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 59,
+      "air_quality_index": 66,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -2605,7 +2569,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 60,
+      "air_quality_index": 66,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2639,7 +2603,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 1.0,
       "uv_index": 0.0,
-      "air_quality_index": 61,
+      "air_quality_index": 67,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2673,7 +2637,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 0.8,
       "uv_index": 0.0,
-      "air_quality_index": 61,
+      "air_quality_index": 67,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2707,7 +2671,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 0.6,
       "uv_index": 0.0,
-      "air_quality_index": 62,
+      "air_quality_index": 68,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": false
@@ -2741,7 +2705,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 0.3,
       "uv_index": 0.0,
-      "air_quality_index": 62,
+      "air_quality_index": 70,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2775,7 +2739,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 63,
+      "air_quality_index": 71,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2809,7 +2773,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 64,
+      "air_quality_index": 71,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2843,7 +2807,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 64,
+      "air_quality_index": 71,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2877,7 +2841,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 65,
+      "air_quality_index": 72,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2911,7 +2875,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 66,
+      "air_quality_index": 72,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2945,7 +2909,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 66,
+      "air_quality_index": 73,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -2979,7 +2943,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.1,
       "uv_index": 0.0,
-      "air_quality_index": 67,
+      "air_quality_index": 73,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3013,7 +2977,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 0.3,
       "uv_index": 0.0,
-      "air_quality_index": 68,
+      "air_quality_index": 74,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3047,7 +3011,7 @@
       "pressure_hpa": 1034.0,
       "visibility_km": 0.3,
       "uv_index": 0.0,
-      "air_quality_index": 69,
+      "air_quality_index": 75,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3081,7 +3045,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 0.4,
       "uv_index": 0.0,
-      "air_quality_index": 69,
+      "air_quality_index": 75,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3115,7 +3079,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 4.0,
       "uv_index": 0.0,
-      "air_quality_index": 70,
+      "air_quality_index": 76,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3149,7 +3113,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 7.0,
       "uv_index": 0.0,
-      "air_quality_index": 70,
+      "air_quality_index": 77,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3183,7 +3147,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 71,
+      "air_quality_index": 78,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3217,7 +3181,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 10.0,
       "uv_index": 0.0,
-      "air_quality_index": 72,
+      "air_quality_index": 79,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3251,7 +3215,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 72,
+      "air_quality_index": 79,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3285,7 +3249,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 15.0,
       "uv_index": 0.0,
-      "air_quality_index": 73,
+      "air_quality_index": 79,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3319,7 +3283,7 @@
       "pressure_hpa": 1035.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 73,
+      "air_quality_index": 80,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3353,7 +3317,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 80,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3387,7 +3351,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 80,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3421,7 +3385,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 81,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3455,7 +3419,7 @@
       "pressure_hpa": 1036.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 82,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3489,7 +3453,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 84,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3523,7 +3487,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 75,
+      "air_quality_index": 86,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
       "is_daily_low_hour": false
@@ -3557,7 +3521,7 @@
       "pressure_hpa": 1037.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 75,
+      "air_quality_index": 89,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3591,7 +3555,7 @@
       "pressure_hpa": 1038.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 75,
+      "air_quality_index": 92,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3625,7 +3589,7 @@
       "pressure_hpa": 1038.0,
       "visibility_km": 20.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 97,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -3659,7 +3623,7 @@
       "pressure_hpa": 1038.0,
       "visibility_km": 25.0,
       "uv_index": 0.0,
-      "air_quality_index": 74,
+      "air_quality_index": 101,
       "condition": "Cloudy",
       "is_daily_high_hour": false,
       "is_daily_low_hour": true
@@ -6116,8 +6080,7 @@
   "extra_metadata": {
     "provider_source": {
       "name": "Foreca",
-      "url": "http://www.foreca.com",
-      "gridEnabled": 1
+      "url": "http://www.foreca.com"
     },
     "last_updated": "2026-12-02T00:21:00+00:00",
     "locale_used": "en-gb"
