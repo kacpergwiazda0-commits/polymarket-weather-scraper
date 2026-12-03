@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-03T03:00:08Z",
+  "scraped_at_utc": "2026-12-03T04:00:06Z",
   "city": "Moscow",
   "city_slug": "moscow",
   "station_icao": "UUWW",
@@ -19,9 +19,8 @@
       "date": "2026-12-03",
       "unit": "C",
       "highest_temperature": -4,
-      "highest_temperature_duration_hours": 18,
+      "highest_temperature_duration_hours": 17,
       "highest_temperature_hours": [
-        "05:00",
         "07:00",
         "08:00",
         "09:00",
@@ -43,7 +42,6 @@
       "highest_temperature_max_consecutive_hours": 17,
       "highest_temperature_exact": -4.0,
       "highest_temperature_exact_hours": [
-        "05:00",
         "07:00",
         "08:00",
         "09:00",
@@ -64,33 +62,49 @@
       ],
       "highest_temperature_c": -4.0,
       "highest_temperature_f": 25.0,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-03T03:00:08Z",
-      "lowest_temperature": -5,
-      "lowest_temperature_duration_hours": 1,
+      "lowest_temperature": -4,
+      "lowest_temperature_duration_hours": 17,
       "lowest_temperature_hours": [
-        "06:00"
+        "07:00",
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00",
+        "23:00"
       ],
-      "lowest_temperature_exact": -5.0,
-      "avg_temperature": -4.05,
+      "lowest_temperature_exact": -4.0,
+      "avg_temperature": -4.0,
       "max_feels_like": -4,
       "min_feels_like": -9,
       "max_humidity_pct": 90.0,
-      "min_humidity_pct": 81.0,
-      "avg_humidity_pct": 83.6,
+      "min_humidity_pct": 82.0,
+      "avg_humidity_pct": 83.7,
       "max_precip_prob_pct": 72.0,
-      "total_precip_mm": 0.4,
-      "total_rain_mm": 0.4,
+      "total_precip_mm": 0.39,
+      "total_rain_mm": 0.39,
       "total_snow_cm": 0.04,
       "max_wind_speed_kmh": 14.0,
       "max_wind_speed_mph": 9.0,
       "max_wind_gust_kmh": 32.0,
       "max_wind_gust_mph": 20.0,
-      "avg_cloud_cover_pct": 3.7,
-      "avg_pressure_hpa": 1028.7,
+      "avg_cloud_cover_pct": 3.9,
+      "avg_pressure_hpa": 1028.4,
       "max_uv_index": 0.0,
       "dominant_condition": "Overcast",
-      "hours_analyzed": 19
+      "hours_analyzed": 17
     },
     {
       "date": "2026-12-04",
@@ -121,7 +135,7 @@
       ],
       "highest_temperature_c": -4.0,
       "highest_temperature_f": 25.0,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": -6,
       "lowest_temperature_duration_hours": 4,
@@ -136,8 +150,8 @@
       "max_feels_like": -4,
       "min_feels_like": -11,
       "max_humidity_pct": 94.0,
-      "min_humidity_pct": 81.0,
-      "avg_humidity_pct": 88.2,
+      "min_humidity_pct": 82.0,
+      "avg_humidity_pct": 88.3,
       "max_precip_prob_pct": 98.0,
       "total_precip_mm": 6.62,
       "total_rain_mm": 6.62,
@@ -173,7 +187,7 @@
       ],
       "highest_temperature_c": -6.0,
       "highest_temperature_f": 21.0,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-02T20:58:54Z",
       "lowest_temperature": -11,
       "lowest_temperature_duration_hours": 3,
@@ -218,7 +232,7 @@
       ],
       "highest_temperature_c": -1.0,
       "highest_temperature_f": 30.0,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-03T02:00:06Z",
       "lowest_temperature": -7,
       "lowest_temperature_duration_hours": 7,
@@ -289,7 +303,7 @@
       ],
       "highest_temperature_c": 0.0,
       "highest_temperature_f": 32.0,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-03T00:00:07Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 12,
@@ -371,7 +385,7 @@
       ],
       "highest_temperature_c": 0.0,
       "highest_temperature_f": 32.0,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 9,
@@ -436,7 +450,7 @@
       ],
       "highest_temperature_c": -2.0,
       "highest_temperature_f": 28.0,
-      "consecutive_scrapes_with_same_high": 6,
+      "consecutive_scrapes_with_same_high": 7,
       "high_first_predicted_at_utc": "2026-12-02T22:00:07Z",
       "lowest_temperature": -4,
       "lowest_temperature_duration_hours": 4,
@@ -470,74 +484,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-03T05:00",
-      "date_local": "2026-12-03",
-      "hour_local": "05:00",
-      "time_utc": "2026-12-03T03:00:00.000Z",
-      "temperature_c": -4.0,
-      "temperature_f": 25.0,
-      "temperature_market": -4,
-      "temperature_market_raw": -4.0,
-      "feels_like_c": -7.0,
-      "feels_like_f": 19.0,
-      "feels_like_market": -7,
-      "dew_point_c": -6.0,
-      "dew_point_f": 21.0,
-      "humidity_pct": 86.0,
-      "precip_prob_pct": 4.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 7.0,
-      "wind_speed_mph": 4.0,
-      "wind_gust_kmh": 14.0,
-      "wind_gust_mph": 9.0,
-      "wind_direction_deg": 135,
-      "wind_direction_cardinal": "SE",
-      "cloud_cover_pct": 3.0,
-      "pressure_hpa": 1031.0,
-      "visibility_km": null,
-      "uv_index": 0.0,
-      "air_quality_index": 168,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
-      "time_local": "2026-12-03T06:00",
-      "date_local": "2026-12-03",
-      "hour_local": "06:00",
-      "time_utc": "2026-12-03T04:00:00.000Z",
-      "temperature_c": -5.0,
-      "temperature_f": 23.0,
-      "temperature_market": -5,
-      "temperature_market_raw": -5.0,
-      "feels_like_c": -5.0,
-      "feels_like_f": 23.0,
-      "feels_like_market": -5,
-      "dew_point_c": -6.0,
-      "dew_point_f": 21.0,
-      "humidity_pct": 90.0,
-      "precip_prob_pct": 4.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 4.0,
-      "wind_speed_mph": 2.0,
-      "wind_gust_kmh": 14.0,
-      "wind_gust_mph": 9.0,
-      "wind_direction_deg": 135,
-      "wind_direction_cardinal": "SE",
-      "cloud_cover_pct": 3.0,
-      "pressure_hpa": 1031.0,
-      "visibility_km": null,
-      "uv_index": 0.0,
-      "air_quality_index": 162,
-      "condition": "Cloudy",
-      "is_daily_high_hour": false,
-      "is_daily_low_hour": true
-    },
-    {
       "time_local": "2026-12-03T07:00",
       "date_local": "2026-12-03",
       "hour_local": "07:00",
@@ -551,7 +497,7 @@
       "feels_like_market": -7,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 88.0,
+      "humidity_pct": 90.0,
       "precip_prob_pct": 5.0,
       "precip_mm": 0.0,
       "rain_mm": 0.0,
@@ -569,7 +515,7 @@
       "air_quality_index": 161,
       "condition": "Cloudy",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T08:00",
@@ -585,7 +531,7 @@
       "feels_like_market": -8,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 86.0,
+      "humidity_pct": 88.0,
       "precip_prob_pct": 6.0,
       "precip_mm": 0.0,
       "rain_mm": 0.0,
@@ -596,14 +542,14 @@
       "wind_gust_mph": 13.0,
       "wind_direction_deg": 135,
       "wind_direction_cardinal": "SE",
-      "cloud_cover_pct": 3.0,
+      "cloud_cover_pct": 4.0,
       "pressure_hpa": 1031.0,
       "visibility_km": null,
       "uv_index": 0.0,
       "air_quality_index": 165,
-      "condition": "Cloudy",
+      "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T09:00",
@@ -619,10 +565,10 @@
       "feels_like_market": -4,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 84.0,
+      "humidity_pct": 85.0,
       "precip_prob_pct": 7.0,
-      "precip_mm": 0.01,
-      "rain_mm": 0.01,
+      "precip_mm": 0.0,
+      "rain_mm": 0.0,
       "snow_cm": 0.0,
       "wind_speed_kmh": 4.0,
       "wind_speed_mph": 2.0,
@@ -630,14 +576,14 @@
       "wind_gust_mph": 13.0,
       "wind_direction_deg": 135,
       "wind_direction_cardinal": "SE",
-      "cloud_cover_pct": 3.0,
+      "cloud_cover_pct": 4.0,
       "pressure_hpa": 1031.0,
       "visibility_km": null,
       "uv_index": 0.0,
       "air_quality_index": 169,
-      "condition": "Cloudy",
+      "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T10:00",
@@ -653,7 +599,7 @@
       "feels_like_market": -8,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 83.0,
+      "humidity_pct": 84.0,
       "precip_prob_pct": 7.0,
       "precip_mm": 0.01,
       "rain_mm": 0.01,
@@ -671,7 +617,7 @@
       "air_quality_index": 163,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T11:00",
@@ -687,7 +633,7 @@
       "feels_like_market": -8,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 82.0,
+      "humidity_pct": 83.0,
       "precip_prob_pct": 7.0,
       "precip_mm": 0.01,
       "rain_mm": 0.01,
@@ -705,7 +651,7 @@
       "air_quality_index": 159,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T12:00",
@@ -739,7 +685,7 @@
       "air_quality_index": 155,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T13:00",
@@ -773,7 +719,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T14:00",
@@ -789,7 +735,7 @@
       "feels_like_market": -8,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 81.0,
+      "humidity_pct": 82.0,
       "precip_prob_pct": 8.0,
       "precip_mm": 0.01,
       "rain_mm": 0.01,
@@ -807,7 +753,7 @@
       "air_quality_index": 151,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T15:00",
@@ -823,7 +769,7 @@
       "feels_like_market": -7,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 82.0,
+      "humidity_pct": 83.0,
       "precip_prob_pct": 8.0,
       "precip_mm": 0.01,
       "rain_mm": 0.01,
@@ -841,7 +787,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T16:00",
@@ -857,7 +803,7 @@
       "feels_like_market": -8,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 82.0,
+      "humidity_pct": 83.0,
       "precip_prob_pct": 9.0,
       "precip_mm": 0.0,
       "rain_mm": 0.0,
@@ -875,7 +821,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T17:00",
@@ -909,7 +855,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T18:00",
@@ -943,7 +889,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T19:00",
@@ -977,7 +923,7 @@
       "air_quality_index": 152,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T20:00",
@@ -1011,7 +957,7 @@
       "air_quality_index": 136,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T21:00",
@@ -1045,7 +991,7 @@
       "air_quality_index": 123,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T22:00",
@@ -1079,7 +1025,7 @@
       "air_quality_index": 114,
       "condition": "Overcast",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-03T23:00",
@@ -1095,7 +1041,7 @@
       "feels_like_market": -9,
       "dew_point_c": -6.0,
       "dew_point_f": 21.0,
-      "humidity_pct": 84.0,
+      "humidity_pct": 85.0,
       "precip_prob_pct": 72.0,
       "precip_mm": 0.24,
       "rain_mm": 0.24,
@@ -1113,7 +1059,7 @@
       "air_quality_index": 108,
       "condition": "Overcast and snow showers",
       "is_daily_high_hour": true,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-04T00:00",
@@ -1163,7 +1109,7 @@
       "feels_like_market": -10,
       "dew_point_c": -7.0,
       "dew_point_f": 19.0,
-      "humidity_pct": 82.0,
+      "humidity_pct": 83.0,
       "precip_prob_pct": 89.0,
       "precip_mm": 0.83,
       "rain_mm": 0.83,
@@ -1197,7 +1143,7 @@
       "feels_like_market": -10,
       "dew_point_c": -7.0,
       "dew_point_f": 19.0,
-      "humidity_pct": 81.0,
+      "humidity_pct": 82.0,
       "precip_prob_pct": 93.0,
       "precip_mm": 0.78,
       "rain_mm": 0.78,
