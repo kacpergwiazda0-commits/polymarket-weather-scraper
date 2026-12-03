@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-03T21:04:10Z",
+  "scraped_at_utc": "2026-12-03T22:00:07Z",
   "city": "London",
   "city_slug": "london",
   "station_icao": "EGLC",
@@ -18,20 +18,21 @@
     {
       "date": "2026-12-03",
       "unit": "C",
-      "highest_temperature": 11,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 10,
+      "highest_temperature_duration_hours": 2,
       "highest_temperature_hours": [
-        "21:00"
+        "22:00",
+        "23:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 10.52,
+      "highest_temperature_max_consecutive_hours": 2,
+      "highest_temperature_exact": 10.27,
       "highest_temperature_exact_hours": [
-        "21:00"
+        "22:00"
       ],
-      "highest_temperature_c": 10.52,
-      "highest_temperature_f": 50.94,
+      "highest_temperature_c": 10.27,
+      "highest_temperature_f": 50.49,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
+      "high_first_predicted_at_utc": "2026-12-03T22:00:07Z",
       "lowest_temperature": 10,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +40,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 10.05,
-      "avg_temperature": 10.28,
+      "avg_temperature": 10.16,
       "max_feels_like": 11,
       "min_feels_like": 10,
       "max_humidity_pct": 96.0,
-      "min_humidity_pct": 94.0,
-      "avg_humidity_pct": 95.0,
+      "min_humidity_pct": 95.0,
+      "avg_humidity_pct": 95.5,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
       "max_wind_speed_kmh": 6.0,
       "max_wind_speed_mph": 3.73,
-      "max_wind_gust_kmh": 13.26,
-      "max_wind_gust_mph": 8.24,
-      "avg_cloud_cover_pct": 92.3,
-      "avg_pressure_hpa": 1035.3,
+      "max_wind_gust_kmh": 12.65,
+      "max_wind_gust_mph": 7.86,
+      "avg_cloud_cover_pct": 92.5,
+      "avg_pressure_hpa": 1035.4,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 3
+      "hours_analyzed": 2
     },
     {
       "date": "2026-12-04",
@@ -76,7 +77,7 @@
       ],
       "highest_temperature_c": 12.24,
       "highest_temperature_f": 54.03,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-02T20:58:54Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 2,
@@ -120,7 +121,7 @@
       ],
       "highest_temperature_c": 10.53,
       "highest_temperature_f": 50.95,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-03T07:00:07Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 8,
@@ -174,7 +175,7 @@
       ],
       "highest_temperature_c": 10.06,
       "highest_temperature_f": 50.11,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-02T20:58:54Z",
       "lowest_temperature": 6,
       "lowest_temperature_duration_hours": 5,
@@ -225,7 +226,7 @@
       ],
       "highest_temperature_c": 9.28,
       "highest_temperature_f": 48.7,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 1,
@@ -268,7 +269,7 @@
       ],
       "highest_temperature_c": 9.59,
       "highest_temperature_f": 49.26,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-03T07:00:07Z",
       "lowest_temperature": 4,
       "lowest_temperature_duration_hours": 2,
@@ -312,7 +313,7 @@
       ],
       "highest_temperature_c": 10.55,
       "highest_temperature_f": 50.99,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 3,
@@ -345,40 +346,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-03T21:00",
-      "date_local": "2026-12-03",
-      "hour_local": "21:00",
-      "time_utc": "2026-12-03T21:00:00Z",
-      "temperature_c": 10.52,
-      "temperature_f": 50.94,
-      "temperature_market": 11,
-      "temperature_market_raw": 10.52,
-      "feels_like_c": 10.71,
-      "feels_like_f": 51.28,
-      "feels_like_market": 11,
-      "dew_point_c": 9.59,
-      "dew_point_f": 49.26,
-      "humidity_pct": 94.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 5.29,
-      "wind_speed_mph": 3.29,
-      "wind_gust_kmh": 13.26,
-      "wind_gust_mph": 8.24,
-      "wind_direction_deg": 102,
-      "wind_direction_cardinal": "ESE",
-      "cloud_cover_pct": 92.0,
-      "pressure_hpa": 1035.2,
-      "visibility_km": 14.99,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-03T22:00",
       "date_local": "2026-12-03",
       "hour_local": "22:00",
@@ -409,7 +376,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -443,7 +410,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5344,7 +5311,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 227,
+    "hours_count": 226,
     "reported_location": "London, United Kingdom"
   }
 }
