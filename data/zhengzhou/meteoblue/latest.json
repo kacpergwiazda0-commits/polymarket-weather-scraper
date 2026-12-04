@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-04T16:00:09Z",
+  "scraped_at_utc": "2026-12-04T17:00:06Z",
   "city": "Zhengzhou",
   "city_slug": "zhengzhou",
   "station_icao": "ZHCC",
@@ -11,7 +11,7 @@
   "website_id": "meteoblue",
   "website_name": "meteoblue",
   "source_url": "https://www.meteoblue.com/en/weather/week/34.520N113.841E",
-  "source_mode": "live_web_scrape+multimodel",
+  "source_mode": "multimodel_nwp_feed",
   "success": true,
   "error": null,
   "daily_7day_summary": [
@@ -30,7 +30,7 @@
       ],
       "highest_temperature_c": 11.5,
       "highest_temperature_f": 52.7,
-      "consecutive_scrapes_with_same_high": 18,
+      "consecutive_scrapes_with_same_high": 19,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 4,
@@ -76,7 +76,7 @@
       ],
       "highest_temperature_c": 6.5,
       "highest_temperature_f": 43.7,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T13:00:07Z",
       "lowest_temperature": 3,
       "lowest_temperature_duration_hours": 4,
@@ -122,7 +122,7 @@
       ],
       "highest_temperature_c": 2.5,
       "highest_temperature_f": 36.5,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T13:00:07Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 4,
@@ -177,7 +177,7 @@
       ],
       "highest_temperature_c": 1.3,
       "highest_temperature_f": 34.34,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T13:00:07Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 8,
@@ -229,7 +229,7 @@
       ],
       "highest_temperature_c": 2.4,
       "highest_temperature_f": 36.32,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T13:00:07Z",
       "lowest_temperature": -3,
       "lowest_temperature_duration_hours": 1,
@@ -273,7 +273,7 @@
       ],
       "highest_temperature_c": 8.4,
       "highest_temperature_f": 47.12,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T13:00:07Z",
       "lowest_temperature": -4,
       "lowest_temperature_duration_hours": 1,
@@ -317,7 +317,7 @@
       ],
       "highest_temperature_c": 4.9,
       "highest_temperature_f": 40.82,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-04T16:00:09Z",
       "lowest_temperature": -2,
       "lowest_temperature_duration_hours": 6,
@@ -6067,6 +6067,6 @@
   ],
   "extra_metadata": {
     "coord_slug": "34.520N113.841E",
-    "web_days_overlaid": 1
+    "web_days_overlaid": 0
   }
 }
