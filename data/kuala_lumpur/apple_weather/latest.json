@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-04T00:00:06Z",
+  "scraped_at_utc": "2026-12-04T01:00:07Z",
   "city": "Kuala Lumpur",
   "city_slug": "kuala_lumpur",
   "station_icao": "WMKK",
@@ -34,20 +34,21 @@
       ],
       "highest_temperature_c": 31.28,
       "highest_temperature_f": 88.3,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
-      "lowest_temperature": 25,
-      "lowest_temperature_duration_hours": 1,
+      "lowest_temperature": 26,
+      "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
-        "08:00"
+        "09:00",
+        "23:00"
       ],
-      "lowest_temperature_exact": 25.0,
-      "avg_temperature": 28.68,
+      "lowest_temperature_exact": 26.34,
+      "avg_temperature": 28.93,
       "max_feels_like": 33,
-      "min_feels_like": 27,
-      "max_humidity_pct": 93.0,
+      "min_feels_like": 28,
+      "max_humidity_pct": 88.0,
       "min_humidity_pct": 68.0,
-      "avg_humidity_pct": 78.3,
+      "avg_humidity_pct": 77.3,
       "max_precip_prob_pct": 47.0,
       "total_precip_mm": 8.82,
       "total_rain_mm": 8.82,
@@ -57,10 +58,10 @@
       "max_wind_gust_kmh": 15.08,
       "max_wind_gust_mph": 9.37,
       "avg_cloud_cover_pct": 86.2,
-      "avg_pressure_hpa": 1010.3,
+      "avg_pressure_hpa": 1010.2,
       "max_uv_index": 6.0,
       "dominant_condition": "MostlyCloudy",
-      "hours_analyzed": 16
+      "hours_analyzed": 15
     },
     {
       "date": "2026-12-05",
@@ -79,7 +80,7 @@
       ],
       "highest_temperature_c": 32.02,
       "highest_temperature_f": 89.64,
-      "consecutive_scrapes_with_same_high": 11,
+      "consecutive_scrapes_with_same_high": 12,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 7,
@@ -129,7 +130,7 @@
       ],
       "highest_temperature_c": 32.19,
       "highest_temperature_f": 89.94,
-      "consecutive_scrapes_with_same_high": 15,
+      "consecutive_scrapes_with_same_high": 16,
       "high_first_predicted_at_utc": "2026-12-02T20:58:54Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 5,
@@ -178,7 +179,7 @@
       ],
       "highest_temperature_c": 31.03,
       "highest_temperature_f": 87.85,
-      "consecutive_scrapes_with_same_high": 11,
+      "consecutive_scrapes_with_same_high": 12,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 6,
@@ -228,7 +229,7 @@
       ],
       "highest_temperature_c": 31.39,
       "highest_temperature_f": 88.5,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 6,
@@ -277,7 +278,7 @@
       ],
       "highest_temperature_c": 31.9,
       "highest_temperature_f": 89.42,
-      "consecutive_scrapes_with_same_high": 11,
+      "consecutive_scrapes_with_same_high": 12,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": 24,
       "lowest_temperature_duration_hours": 1,
@@ -323,7 +324,7 @@
       ],
       "highest_temperature_c": 32.14,
       "highest_temperature_f": 89.85,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 7,
@@ -360,40 +361,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-04T08:00",
-      "date_local": "2026-12-04",
-      "hour_local": "08:00",
-      "time_utc": "2026-12-04T00:00:00Z",
-      "temperature_c": 25.0,
-      "temperature_f": 77.0,
-      "temperature_market": 25,
-      "temperature_market_raw": 25.0,
-      "feels_like_c": 27.11,
-      "feels_like_f": 80.8,
-      "feels_like_market": 27,
-      "dew_point_c": 23.79,
-      "dew_point_f": 74.82,
-      "humidity_pct": 93.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 2.59,
-      "wind_speed_mph": 1.61,
-      "wind_gust_kmh": 6.08,
-      "wind_gust_mph": 3.78,
-      "wind_direction_deg": 12,
-      "wind_direction_cardinal": "NNE",
-      "cloud_cover_pct": 86.0,
-      "pressure_hpa": 1011.8,
-      "visibility_km": 15.08,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
-      "is_daily_low_hour": true
-    },
-    {
       "time_local": "2026-12-04T09:00",
       "date_local": "2026-12-04",
       "hour_local": "09:00",
@@ -425,7 +392,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-04T10:00",
@@ -901,7 +868,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-05T00:00",
@@ -5801,7 +5768,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 240,
+    "hours_count": 239,
     "reported_location": "Kuala Lumpur, Malaysia"
   }
 }
