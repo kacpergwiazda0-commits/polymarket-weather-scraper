@@ -1,0 +1,20 @@
+{
+  "scraped_at_utc": "2026-12-04T19:00:07Z",
+  "city": "Austin",
+  "city_slug": "austin",
+  "station_icao": "KAUS",
+  "station_name": "Austin-Bergstrom International Airport",
+  "latitude": 30.1975,
+  "longitude": -97.6664,
+  "timezone": "America/Chicago",
+  "polymarket_unit": "F",
+  "website_id": "msn_weather",
+  "website_name": "Microsoft Weather (MSN)",
+  "source_url": "",
+  "source_mode": "error",
+  "success": false,
+  "error": "Could not locate embedded WeatherData state on MSN Weather page",
+  "daily_7day_summary": [],
+  "hourly_7day_forecast": [],
+  "extra_metadata": {}
+}
