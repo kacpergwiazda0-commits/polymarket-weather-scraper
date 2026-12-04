@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-04T10:43:20Z",
+  "scraped_at_utc": "2026-12-04T11:00:07Z",
   "city": "Munich",
   "city_slug": "munich",
   "station_icao": "EDDM",
@@ -33,33 +33,35 @@
       ],
       "highest_temperature_c": 1.28,
       "highest_temperature_f": 34.3,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
-      "lowest_temperature": -2,
-      "lowest_temperature_duration_hours": 1,
+      "lowest_temperature": -1,
+      "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
-        "11:00"
+        "12:00",
+        "22:00",
+        "23:00"
       ],
-      "lowest_temperature_exact": -1.93,
-      "avg_temperature": -0.08,
+      "lowest_temperature_exact": -0.83,
+      "avg_temperature": 0.07,
       "max_feels_like": 1,
-      "min_feels_like": -2,
+      "min_feels_like": 0,
       "max_humidity_pct": 91.0,
       "min_humidity_pct": 80.0,
-      "avg_humidity_pct": 86.1,
+      "avg_humidity_pct": 85.9,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
       "max_wind_speed_kmh": 5.64,
       "max_wind_speed_mph": 3.5,
-      "max_wind_gust_kmh": 13.09,
-      "max_wind_gust_mph": 8.13,
-      "avg_cloud_cover_pct": 79.2,
-      "avg_pressure_hpa": 1038.3,
+      "max_wind_gust_kmh": 13.02,
+      "max_wind_gust_mph": 8.09,
+      "avg_cloud_cover_pct": 79.0,
+      "avg_pressure_hpa": 1038.2,
       "max_uv_index": 1.0,
       "dominant_condition": "MostlyCloudy",
-      "hours_analyzed": 13
+      "hours_analyzed": 12
     },
     {
       "date": "2026-12-05",
@@ -79,7 +81,7 @@
       ],
       "highest_temperature_c": 1.2,
       "highest_temperature_f": 34.16,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-04T06:00:06Z",
       "lowest_temperature": -3,
       "lowest_temperature_duration_hours": 1,
@@ -125,7 +127,7 @@
       ],
       "highest_temperature_c": 0.48,
       "highest_temperature_f": 32.86,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-04T10:43:20Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 4,
@@ -172,7 +174,7 @@
       ],
       "highest_temperature_c": -0.15,
       "highest_temperature_f": 31.73,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-04T07:00:08Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 7,
@@ -222,7 +224,7 @@
       ],
       "highest_temperature_c": 2.87,
       "highest_temperature_f": 37.17,
-      "consecutive_scrapes_with_same_high": 13,
+      "consecutive_scrapes_with_same_high": 14,
       "high_first_predicted_at_utc": "2026-12-03T07:00:07Z",
       "lowest_temperature": -5,
       "lowest_temperature_duration_hours": 8,
@@ -276,7 +278,7 @@
       ],
       "highest_temperature_c": 4.46,
       "highest_temperature_f": 40.03,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": -1,
       "lowest_temperature_duration_hours": 8,
@@ -326,7 +328,7 @@
       ],
       "highest_temperature_c": 7.08,
       "highest_temperature_f": 44.74,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-04T10:43:20Z",
       "lowest_temperature": 1,
       "lowest_temperature_duration_hours": 7,
@@ -363,40 +365,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-04T11:00",
-      "date_local": "2026-12-04",
-      "hour_local": "11:00",
-      "time_utc": "2026-12-04T10:00:00Z",
-      "temperature_c": -1.93,
-      "temperature_f": 28.53,
-      "temperature_market": -2,
-      "temperature_market_raw": -1.93,
-      "feels_like_c": -1.85,
-      "feels_like_f": 28.67,
-      "feels_like_market": -2,
-      "dew_point_c": -3.65,
-      "dew_point_f": 25.43,
-      "humidity_pct": 88.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 5.36,
-      "wind_speed_mph": 3.33,
-      "wind_gust_kmh": 13.09,
-      "wind_gust_mph": 8.13,
-      "wind_direction_deg": 86,
-      "wind_direction_cardinal": "E",
-      "cloud_cover_pct": 82.0,
-      "pressure_hpa": 1039.7,
-      "visibility_km": 11.73,
-      "uv_index": 1.0,
-      "air_quality_index": null,
-      "condition": "MostlyCloudy",
-      "is_daily_high_hour": false,
-      "is_daily_low_hour": true
-    },
-    {
       "time_local": "2026-12-04T12:00",
       "date_local": "2026-12-04",
       "hour_local": "12:00",
@@ -428,7 +396,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-04T13:00",
@@ -768,7 +736,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-04T23:00",
@@ -802,7 +770,7 @@
       "air_quality_index": null,
       "condition": "MostlyCloudy",
       "is_daily_high_hour": false,
-      "is_daily_low_hour": false
+      "is_daily_low_hour": true
     },
     {
       "time_local": "2026-12-05T00:00",
@@ -5702,7 +5670,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 237,
+    "hours_count": 236,
     "reported_location": "Munich, Germany"
   }
 }

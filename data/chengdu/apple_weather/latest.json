@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-04T10:43:20Z",
+  "scraped_at_utc": "2026-12-04T11:00:07Z",
   "city": "Chengdu",
   "city_slug": "chengdu",
   "station_icao": "ZUUU",
@@ -18,20 +18,21 @@
     {
       "date": "2026-12-04",
       "unit": "C",
-      "highest_temperature": 17,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 16,
+      "highest_temperature_duration_hours": 2,
       "highest_temperature_hours": [
-        "18:00"
+        "19:00",
+        "20:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 17.04,
+      "highest_temperature_max_consecutive_hours": 2,
+      "highest_temperature_exact": 16.23,
       "highest_temperature_exact_hours": [
-        "18:00"
+        "19:00"
       ],
-      "highest_temperature_c": 17.04,
-      "highest_temperature_f": 62.67,
-      "consecutive_scrapes_with_same_high": 4,
-      "high_first_predicted_at_utc": "2026-12-04T05:00:06Z",
+      "highest_temperature_c": 16.23,
+      "highest_temperature_f": 61.21,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-12-04T11:00:07Z",
       "lowest_temperature": 15,
       "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
@@ -40,25 +41,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 14.51,
-      "avg_temperature": 15.62,
-      "max_feels_like": 17,
+      "avg_temperature": 15.33,
+      "max_feels_like": 16,
       "min_feels_like": 14,
       "max_humidity_pct": 71.0,
-      "min_humidity_pct": 63.0,
-      "avg_humidity_pct": 68.3,
+      "min_humidity_pct": 67.0,
+      "avg_humidity_pct": 69.4,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 4.32,
-      "max_wind_speed_mph": 2.68,
+      "max_wind_speed_kmh": 4.24,
+      "max_wind_speed_mph": 2.63,
       "max_wind_gust_kmh": 7.91,
       "max_wind_gust_mph": 4.92,
-      "avg_cloud_cover_pct": 12.7,
+      "avg_cloud_cover_pct": 10.0,
       "avg_pressure_hpa": 1004.5,
       "max_uv_index": 0.0,
       "dominant_condition": "Clear",
-      "hours_analyzed": 6
+      "hours_analyzed": 5
     },
     {
       "date": "2026-12-05",
@@ -78,7 +79,7 @@
       ],
       "highest_temperature_c": 19.43,
       "highest_temperature_f": 66.97,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-04T10:43:20Z",
       "lowest_temperature": 12,
       "lowest_temperature_duration_hours": 3,
@@ -126,7 +127,7 @@
       ],
       "highest_temperature_c": 19.42,
       "highest_temperature_f": 66.96,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-03T21:04:10Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 5,
@@ -182,7 +183,7 @@
       ],
       "highest_temperature_c": 14.27,
       "highest_temperature_f": 57.69,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-04T02:00:06Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 2,
@@ -233,7 +234,7 @@
       ],
       "highest_temperature_c": 11.41,
       "highest_temperature_f": 52.54,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-04T02:00:06Z",
       "lowest_temperature": 8,
       "lowest_temperature_duration_hours": 2,
@@ -282,7 +283,7 @@
       ],
       "highest_temperature_c": 11.39,
       "highest_temperature_f": 52.5,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-04T02:00:06Z",
       "lowest_temperature": 6,
       "lowest_temperature_duration_hours": 2,
@@ -328,7 +329,7 @@
       ],
       "highest_temperature_c": 13.33,
       "highest_temperature_f": 55.99,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-04T02:00:06Z",
       "lowest_temperature": 5,
       "lowest_temperature_duration_hours": 3,
@@ -361,40 +362,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-04T18:00",
-      "date_local": "2026-12-04",
-      "hour_local": "18:00",
-      "time_utc": "2026-12-04T10:00:00Z",
-      "temperature_c": 17.04,
-      "temperature_f": 62.67,
-      "temperature_market": 17,
-      "temperature_market_raw": 17.04,
-      "feels_like_c": 16.51,
-      "feels_like_f": 61.72,
-      "feels_like_market": 17,
-      "dew_point_c": 9.94,
-      "dew_point_f": 49.89,
-      "humidity_pct": 63.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 4.32,
-      "wind_speed_mph": 2.68,
-      "wind_gust_kmh": 5.5,
-      "wind_gust_mph": 3.42,
-      "wind_direction_deg": 30,
-      "wind_direction_cardinal": "NNE",
-      "cloud_cover_pct": 26.0,
-      "pressure_hpa": 1004.1,
-      "visibility_km": 17.5,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyClear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-04T19:00",
       "date_local": "2026-12-04",
       "hour_local": "19:00",
@@ -425,7 +392,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -459,7 +426,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5462,7 +5429,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 230,
+    "hours_count": 229,
     "reported_location": "Chengdu, China"
   }
 }
