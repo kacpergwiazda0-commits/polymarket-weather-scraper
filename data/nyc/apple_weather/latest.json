@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T02:30:34Z",
+  "scraped_at_utc": "2026-12-05T03:00:06Z",
   "city": "New York",
   "city_slug": "nyc",
   "station_icao": "KLGA",
@@ -18,20 +18,21 @@
     {
       "date": "2026-12-04",
       "unit": "F",
-      "highest_temperature": 56,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 55,
+      "highest_temperature_duration_hours": 2,
       "highest_temperature_hours": [
-        "21:00"
+        "22:00",
+        "23:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 55.63,
+      "highest_temperature_max_consecutive_hours": 2,
+      "highest_temperature_exact": 55.18,
       "highest_temperature_exact_hours": [
-        "21:00"
+        "22:00"
       ],
-      "highest_temperature_c": 13.13,
-      "highest_temperature_f": 55.63,
+      "highest_temperature_c": 12.88,
+      "highest_temperature_f": 55.18,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
+      "high_first_predicted_at_utc": "2026-12-05T03:00:06Z",
       "lowest_temperature": 55,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +40,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 54.84,
-      "avg_temperature": 55.22,
+      "avg_temperature": 55.01,
       "max_feels_like": 54,
       "min_feels_like": 53,
       "max_humidity_pct": 93.0,
-      "min_humidity_pct": 89.0,
-      "avg_humidity_pct": 90.7,
+      "min_humidity_pct": 90.0,
+      "avg_humidity_pct": 91.5,
       "max_precip_prob_pct": 100.0,
-      "total_precip_mm": 1.93,
-      "total_rain_mm": 1.93,
+      "total_precip_mm": 1.51,
+      "total_rain_mm": 1.51,
       "total_snow_cm": 0.0,
       "max_wind_speed_kmh": 10.03,
       "max_wind_speed_mph": 6.23,
       "max_wind_gust_kmh": 23.47,
       "max_wind_gust_mph": 14.58,
       "avg_cloud_cover_pct": 100.0,
-      "avg_pressure_hpa": 1021.4,
+      "avg_pressure_hpa": 1021.0,
       "max_uv_index": 0.0,
       "dominant_condition": "Rain",
-      "hours_analyzed": 3
+      "hours_analyzed": 2
     },
     {
       "date": "2026-12-05",
@@ -75,7 +76,7 @@
       ],
       "highest_temperature_c": 18.31,
       "highest_temperature_f": 64.96,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 51,
       "lowest_temperature_duration_hours": 1,
@@ -119,7 +120,7 @@
       ],
       "highest_temperature_c": 11.83,
       "highest_temperature_f": 53.29,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T23:00:07Z",
       "lowest_temperature": 40,
       "lowest_temperature_duration_hours": 3,
@@ -165,7 +166,7 @@
       ],
       "highest_temperature_c": 18.04,
       "highest_temperature_f": 64.47,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T23:00:07Z",
       "lowest_temperature": 42,
       "lowest_temperature_duration_hours": 1,
@@ -208,7 +209,7 @@
       ],
       "highest_temperature_c": 8.7,
       "highest_temperature_f": 47.66,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-04T23:00:07Z",
       "lowest_temperature": 37,
       "lowest_temperature_duration_hours": 2,
@@ -254,7 +255,7 @@
       ],
       "highest_temperature_c": 9.0,
       "highest_temperature_f": 48.2,
-      "consecutive_scrapes_with_same_high": 12,
+      "consecutive_scrapes_with_same_high": 13,
       "high_first_predicted_at_utc": "2026-12-04T15:00:07Z",
       "lowest_temperature": 35,
       "lowest_temperature_duration_hours": 2,
@@ -300,7 +301,7 @@
       ],
       "highest_temperature_c": 10.1,
       "highest_temperature_f": 50.18,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-04T19:00:07Z",
       "lowest_temperature": 38,
       "lowest_temperature_duration_hours": 4,
@@ -334,40 +335,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-04T21:00",
-      "date_local": "2026-12-04",
-      "hour_local": "21:00",
-      "time_utc": "2026-12-05T02:00:00Z",
-      "temperature_c": 13.13,
-      "temperature_f": 55.63,
-      "temperature_market": 56,
-      "temperature_market_raw": 55.63,
-      "feels_like_c": 12.27,
-      "feels_like_f": 54.09,
-      "feels_like_market": 54,
-      "dew_point_c": 11.36,
-      "dew_point_f": 52.45,
-      "humidity_pct": 89.0,
-      "precip_prob_pct": 100.0,
-      "precip_mm": 0.69,
-      "rain_mm": 0.69,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 9.2,
-      "wind_speed_mph": 5.72,
-      "wind_gust_kmh": 17.63,
-      "wind_gust_mph": 10.95,
-      "wind_direction_deg": 119,
-      "wind_direction_cardinal": "ESE",
-      "cloud_cover_pct": 100.0,
-      "pressure_hpa": 1022.2,
-      "visibility_km": 14.96,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Rain",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-04T22:00",
       "date_local": "2026-12-04",
       "hour_local": "22:00",
@@ -383,8 +350,8 @@
       "dew_point_f": 52.3,
       "humidity_pct": 90.0,
       "precip_prob_pct": 100.0,
-      "precip_mm": 0.97,
-      "rain_mm": 0.97,
+      "precip_mm": 1.24,
+      "rain_mm": 1.24,
       "snow_cm": 0.0,
       "wind_speed_kmh": 8.07,
       "wind_speed_mph": 5.01,
@@ -398,7 +365,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Rain",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -432,7 +399,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Drizzle",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5333,7 +5300,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 227,
+    "hours_count": 226,
     "reported_location": "New York, NY"
   }
 }

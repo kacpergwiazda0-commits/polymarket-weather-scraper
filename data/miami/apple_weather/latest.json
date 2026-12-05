@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T02:30:34Z",
+  "scraped_at_utc": "2026-12-05T03:00:06Z",
   "city": "Miami",
   "city_slug": "miami",
   "station_icao": "KMIA",
@@ -18,45 +18,45 @@
     {
       "date": "2026-12-04",
       "unit": "F",
-      "highest_temperature": 79,
+      "highest_temperature": 77,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "21:00"
+        "22:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 78.82,
+      "highest_temperature_exact": 76.68,
       "highest_temperature_exact_hours": [
-        "21:00"
+        "22:00"
       ],
-      "highest_temperature_c": 26.01,
-      "highest_temperature_f": 78.82,
+      "highest_temperature_c": 24.82,
+      "highest_temperature_f": 76.68,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
+      "high_first_predicted_at_utc": "2026-12-05T03:00:06Z",
       "lowest_temperature": 76,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 76.28,
-      "avg_temperature": 77.26,
-      "max_feels_like": 81,
+      "avg_temperature": 76.48,
+      "max_feels_like": 79,
       "min_feels_like": 78,
       "max_humidity_pct": 92.0,
-      "min_humidity_pct": 90.0,
-      "avg_humidity_pct": 91.3,
+      "min_humidity_pct": 92.0,
+      "avg_humidity_pct": 92.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 11.44,
-      "max_wind_speed_mph": 7.11,
+      "max_wind_speed_kmh": 10.87,
+      "max_wind_speed_mph": 6.75,
       "max_wind_gust_kmh": 24.49,
       "max_wind_gust_mph": 15.22,
-      "avg_cloud_cover_pct": 90.7,
-      "avg_pressure_hpa": 1021.6,
+      "avg_cloud_cover_pct": 91.0,
+      "avg_pressure_hpa": 1021.5,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 3
+      "hours_analyzed": 2
     },
     {
       "date": "2026-12-05",
@@ -76,7 +76,7 @@
       ],
       "highest_temperature_c": 28.42,
       "highest_temperature_f": 83.16,
-      "consecutive_scrapes_with_same_high": 15,
+      "consecutive_scrapes_with_same_high": 16,
       "high_first_predicted_at_utc": "2026-12-04T12:00:07Z",
       "lowest_temperature": 75,
       "lowest_temperature_duration_hours": 2,
@@ -124,7 +124,7 @@
       ],
       "highest_temperature_c": 28.05,
       "highest_temperature_f": 82.49,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 74,
       "lowest_temperature_duration_hours": 2,
@@ -168,7 +168,7 @@
       ],
       "highest_temperature_c": 28.65,
       "highest_temperature_f": 83.57,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 74,
       "lowest_temperature_duration_hours": 3,
@@ -214,7 +214,7 @@
       ],
       "highest_temperature_c": 28.16,
       "highest_temperature_f": 82.69,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-04T19:00:07Z",
       "lowest_temperature": 72,
       "lowest_temperature_duration_hours": 3,
@@ -260,7 +260,7 @@
       ],
       "highest_temperature_c": 27.57,
       "highest_temperature_f": 81.63,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-04T19:00:07Z",
       "lowest_temperature": 73,
       "lowest_temperature_duration_hours": 4,
@@ -307,7 +307,7 @@
       ],
       "highest_temperature_c": 28.8,
       "highest_temperature_f": 83.84,
-      "consecutive_scrapes_with_same_high": 8,
+      "consecutive_scrapes_with_same_high": 9,
       "high_first_predicted_at_utc": "2026-12-04T19:00:07Z",
       "lowest_temperature": 71,
       "lowest_temperature_duration_hours": 1,
@@ -337,40 +337,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-12-04T21:00",
-      "date_local": "2026-12-04",
-      "hour_local": "21:00",
-      "time_utc": "2026-12-05T02:00:00Z",
-      "temperature_c": 26.01,
-      "temperature_f": 78.82,
-      "temperature_market": 79,
-      "temperature_market_raw": 78.82,
-      "feels_like_c": 27.27,
-      "feels_like_f": 81.09,
-      "feels_like_market": 81,
-      "dew_point_c": 24.24,
-      "dew_point_f": 75.63,
-      "humidity_pct": 90.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 11.44,
-      "wind_speed_mph": 7.11,
-      "wind_gust_kmh": 24.43,
-      "wind_gust_mph": 15.18,
-      "wind_direction_deg": 75,
-      "wind_direction_cardinal": "ENE",
-      "cloud_cover_pct": 90.0,
-      "pressure_hpa": 1021.7,
-      "visibility_km": 16.14,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-12-04T22:00",
       "date_local": "2026-12-04",
@@ -402,7 +368,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5337,7 +5303,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 227,
+    "hours_count": 226,
     "reported_location": "Miami, FL"
   }
 }

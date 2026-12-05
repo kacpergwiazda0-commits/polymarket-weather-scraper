@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T02:30:34Z",
+  "scraped_at_utc": "2026-12-05T03:00:06Z",
   "city": "Atlanta",
   "city_slug": "atlanta",
   "station_icao": "KATL",
@@ -19,19 +19,18 @@
       "date": "2026-12-04",
       "unit": "F",
       "highest_temperature": 65,
-      "highest_temperature_duration_hours": 2,
+      "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "21:00",
         "23:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 65.48,
+      "highest_temperature_exact": 64.76,
       "highest_temperature_exact_hours": [
-        "21:00"
+        "23:00"
       ],
-      "highest_temperature_c": 18.6,
-      "highest_temperature_f": 65.48,
-      "consecutive_scrapes_with_same_high": 2,
+      "highest_temperature_c": 18.2,
+      "highest_temperature_f": 64.76,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-05T01:00:07Z",
       "lowest_temperature": 64,
       "lowest_temperature_duration_hours": 1,
@@ -39,7 +38,7 @@
         "22:00"
       ],
       "lowest_temperature_exact": 64.4,
-      "avg_temperature": 64.88,
+      "avg_temperature": 64.58,
       "max_feels_like": null,
       "min_feels_like": null,
       "max_humidity_pct": 99.5,
@@ -53,11 +52,11 @@
       "max_wind_speed_mph": 8.05,
       "max_wind_gust_kmh": null,
       "max_wind_gust_mph": null,
-      "avg_cloud_cover_pct": 99.2,
-      "avg_pressure_hpa": 1020.3,
+      "avg_cloud_cover_pct": 100.0,
+      "avg_pressure_hpa": 1020.4,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 3
+      "hours_analyzed": 2
     },
     {
       "date": "2026-12-05",
@@ -76,7 +75,7 @@
       ],
       "highest_temperature_c": 23.9,
       "highest_temperature_f": 75.02,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 61,
       "lowest_temperature_duration_hours": 1,
@@ -119,7 +118,7 @@
       ],
       "highest_temperature_c": 22.4,
       "highest_temperature_f": 72.32,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 59,
       "lowest_temperature_duration_hours": 6,
@@ -170,7 +169,7 @@
       ],
       "highest_temperature_c": 19.7,
       "highest_temperature_f": 67.46,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 48,
       "lowest_temperature_duration_hours": 1,
@@ -213,7 +212,7 @@
       ],
       "highest_temperature_c": 15.0,
       "highest_temperature_f": 59.0,
-      "consecutive_scrapes_with_same_high": 15,
+      "consecutive_scrapes_with_same_high": 16,
       "high_first_predicted_at_utc": "2026-12-04T12:00:07Z",
       "lowest_temperature": 46,
       "lowest_temperature_duration_hours": 7,
@@ -273,7 +272,7 @@
       ],
       "highest_temperature_c": 11.3,
       "highest_temperature_f": 52.34,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 48,
       "lowest_temperature_duration_hours": 2,
@@ -317,7 +316,7 @@
       ],
       "highest_temperature_c": 14.0,
       "highest_temperature_f": 57.2,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 45,
       "lowest_temperature_duration_hours": 1,
@@ -347,40 +346,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-12-04T21:00",
-      "date_local": "2026-12-04",
-      "hour_local": "21:00",
-      "time_utc": "2026-12-05T02:00:00Z",
-      "temperature_c": 18.6,
-      "temperature_f": 65.48,
-      "temperature_market": 65,
-      "temperature_market_raw": 65.48,
-      "feels_like_c": null,
-      "feels_like_f": null,
-      "feels_like_market": null,
-      "dew_point_c": 18.5,
-      "dew_point_f": 65.3,
-      "humidity_pct": 99.3,
-      "precip_prob_pct": null,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": null,
-      "wind_speed_kmh": 10.08,
-      "wind_speed_mph": 6.26,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "wind_direction_deg": 188,
-      "wind_direction_cardinal": "S",
-      "cloud_cover_pct": 97.7,
-      "pressure_hpa": 1020.1,
-      "visibility_km": null,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-12-04T22:00",
       "date_local": "2026-12-04",
@@ -5347,7 +5312,7 @@
     }
   ],
   "extra_metadata": {
-    "updated_at": "2026-12-05T01:17:19Z",
+    "updated_at": "2026-12-05T01:16:51Z",
     "yr_web_coordinates": "33.6407,-84.4277"
   }
 }
