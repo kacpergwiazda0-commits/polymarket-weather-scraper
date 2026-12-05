@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T00:00:07Z",
+  "scraped_at_utc": "2026-12-05T01:00:07Z",
   "city": "Sao Paulo",
   "city_slug": "sao_paulo",
   "station_icao": "SBGR",
@@ -18,20 +18,21 @@
     {
       "date": "2026-12-04",
       "unit": "C",
-      "highest_temperature": 18,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 17,
+      "highest_temperature_duration_hours": 2,
       "highest_temperature_hours": [
-        "21:00"
+        "22:00",
+        "23:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 17.61,
+      "highest_temperature_max_consecutive_hours": 2,
+      "highest_temperature_exact": 17.38,
       "highest_temperature_exact_hours": [
-        "21:00"
+        "22:00"
       ],
-      "highest_temperature_c": 17.61,
-      "highest_temperature_f": 63.7,
-      "consecutive_scrapes_with_same_high": 2,
-      "high_first_predicted_at_utc": "2026-12-04T23:00:07Z",
+      "highest_temperature_c": 17.38,
+      "highest_temperature_f": 63.28,
+      "consecutive_scrapes_with_same_high": 1,
+      "high_first_predicted_at_utc": "2026-12-05T01:00:07Z",
       "lowest_temperature": 17,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +40,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 17.14,
-      "avg_temperature": 17.38,
+      "avg_temperature": 17.26,
       "max_feels_like": 17,
       "min_feels_like": 17,
       "max_humidity_pct": 90.0,
-      "min_humidity_pct": 86.0,
-      "avg_humidity_pct": 88.0,
+      "min_humidity_pct": 88.0,
+      "avg_humidity_pct": 89.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 10.5,
-      "max_wind_speed_mph": 6.52,
-      "max_wind_gust_kmh": 26.64,
-      "max_wind_gust_mph": 16.55,
-      "avg_cloud_cover_pct": 99.7,
+      "max_wind_speed_kmh": 9.81,
+      "max_wind_speed_mph": 6.1,
+      "max_wind_gust_kmh": 25.25,
+      "max_wind_gust_mph": 15.69,
+      "avg_cloud_cover_pct": 99.5,
       "avg_pressure_hpa": 1021.3,
       "max_uv_index": 0.0,
       "dominant_condition": "Cloudy",
-      "hours_analyzed": 3
+      "hours_analyzed": 2
     },
     {
       "date": "2026-12-05",
@@ -78,7 +79,7 @@
       ],
       "highest_temperature_c": 19.88,
       "highest_temperature_f": 67.78,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 16,
       "lowest_temperature_duration_hours": 3,
@@ -125,7 +126,7 @@
       ],
       "highest_temperature_c": 21.81,
       "highest_temperature_f": 71.26,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-04T23:00:07Z",
       "lowest_temperature": 16,
       "lowest_temperature_duration_hours": 4,
@@ -174,7 +175,7 @@
       ],
       "highest_temperature_c": 25.87,
       "highest_temperature_f": 78.57,
-      "consecutive_scrapes_with_same_high": 33,
+      "consecutive_scrapes_with_same_high": 34,
       "high_first_predicted_at_utc": "2026-12-03T01:00:06Z",
       "lowest_temperature": 19,
       "lowest_temperature_duration_hours": 7,
@@ -225,7 +226,7 @@
       ],
       "highest_temperature_c": 27.23,
       "highest_temperature_f": 81.01,
-      "consecutive_scrapes_with_same_high": 16,
+      "consecutive_scrapes_with_same_high": 17,
       "high_first_predicted_at_utc": "2026-12-04T07:00:08Z",
       "lowest_temperature": 19,
       "lowest_temperature_duration_hours": 2,
@@ -269,7 +270,7 @@
       ],
       "highest_temperature_c": 26.61,
       "highest_temperature_f": 79.9,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-04T18:00:06Z",
       "lowest_temperature": 19,
       "lowest_temperature_duration_hours": 7,
@@ -322,7 +323,7 @@
       ],
       "highest_temperature_c": 28.32,
       "highest_temperature_f": 82.98,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 20,
       "lowest_temperature_duration_hours": 1,
@@ -352,40 +353,6 @@
     }
   ],
   "hourly_7day_forecast": [
-    {
-      "time_local": "2026-12-04T21:00",
-      "date_local": "2026-12-04",
-      "hour_local": "21:00",
-      "time_utc": "2026-12-05T00:00:00Z",
-      "temperature_c": 17.61,
-      "temperature_f": 63.7,
-      "temperature_market": 18,
-      "temperature_market_raw": 17.61,
-      "feels_like_c": 16.93,
-      "feels_like_f": 62.47,
-      "feels_like_market": 17,
-      "dew_point_c": 15.24,
-      "dew_point_f": 59.43,
-      "humidity_pct": 86.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 10.5,
-      "wind_speed_mph": 6.52,
-      "wind_gust_kmh": 26.64,
-      "wind_gust_mph": 16.55,
-      "wind_direction_deg": 119,
-      "wind_direction_cardinal": "ESE",
-      "cloud_cover_pct": 100.0,
-      "pressure_hpa": 1021.3,
-      "visibility_km": 20.51,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Cloudy",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
     {
       "time_local": "2026-12-04T22:00",
       "date_local": "2026-12-04",
@@ -417,7 +384,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -451,7 +418,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5352,7 +5319,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 227,
+    "hours_count": 226,
     "reported_location": "São Paulo, Brazil"
   }
 }
