@@ -29207,3 +29207,31 @@ scraped_at_utc,city,city_slug,station_icao,website_id,website_name,date,unit,hig
 2026-12-05T08:00:07Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-09,C,0,1,14:00,1,-0.5,-0.5,31.1,45,2026-12-02T20:58:54Z,-4,13,-3.11,,0.0,14.4,39.2,Cloudy,24,live_official_api
 2026-12-05T08:00:07Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-10,C,-2,4,12:00|13:00|14:00|15:00,4,-1.8,-1.8,28.76,9,2026-12-05T00:00:07Z,-7,1,-4.06,,0.6,4.32,48.3,Cloudy,24,live_official_api
 2026-12-05T08:00:07Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-11,C,0,1,14:00,1,-0.4,-0.4,31.28,17,2026-12-04T16:00:09Z,-9,4,-5.5,,0.0,5.04,64.6,Clearsky Night,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-05,C,6,1,17:00,1,6.0,6.0,43.0,1,2026-12-05T09:00:06Z,2,1,3.71,2.0,0.0,7.0,78.4,Overcast,7,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-06,C,3,7,11:00|12:00|13:00|14:00|15:00|16:00|17:00,7,3.0,3.0,37.0,13,2026-12-04T21:00:08Z,-1,1,1.92,77.0,0.93,7.0,56.4,Overcast,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-07,C,3,4,13:00|14:00|15:00|16:00,4,3.0,3.0,37.0,1,2026-12-05T09:00:06Z,-4,2,-0.42,96.0,1.62,11.0,67.8,Cloudy,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-08,C,2,3,13:00|14:00|15:00,3,2.0,2.0,36.0,1,2026-12-05T09:00:06Z,-5,4,-2.33,2.0,0.0,14.0,52.7,Cloudy,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-09,C,1,3,13:00|14:00|15:00,3,1.0,1.0,34.0,24,2026-12-04T10:43:20Z,-6,2,-2.88,2.0,0.0,11.0,32.5,Overcast,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-10,C,0,2,14:00|15:00,2,0.0,0.0,32.0,1,2026-12-05T09:00:06Z,-8,2,-4.08,23.0,0.42,7.0,54.2,Clear,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,foreca,Foreca,2026-12-11,C,-2,3,14:00|15:00|16:00,3,-2.0,-2.0,28.0,2,2026-12-05T08:00:07Z,-9,3,-5.33,2.0,0.09,7.0,69.6,Cloudy,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-05,C,4,7,17:00|18:00|19:00|20:00|21:00|22:00|23:00,7,4.0,4.0,39.2,1,2026-12-05T09:00:06Z,4,7,4.0,2.0,0.0,5.0,66.4,Mostly cloudy,7,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-06,C,4,3,00:00|01:00|02:00,3,4.0,4.0,39.2,7,2026-12-05T03:00:06Z,0,2,2.17,62.0,0.14,6.0,64.0,Cloudy,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-07,C,4,2,15:00|16:00,2,4.0,4.0,39.2,1,2026-12-05T09:00:06Z,-2,1,0.58,56.0,0.05,9.0,62.6,Mostly clear,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-08,C,2,3,14:00|15:00|16:00,3,2.0,2.0,35.6,7,2026-12-05T03:00:06Z,-3,5,-1.0,4.0,0.0,11.0,40.2,Mostly clear,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-09,C,0,2,15:00|16:00,2,0.0,0.0,32.0,17,2026-12-04T17:00:06Z,-7,3,-3.83,3.0,0.0,6.0,41.2,Partly cloudy,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-10,C,1,3,14:00|15:00|16:00,3,1.0,1.0,33.8,1,2026-12-05T09:00:06Z,-6,2,-3.08,21.0,0.0,10.0,51.7,Mostly sunny,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,msn_weather,Microsoft Weather (MSN),2026-12-11,C,-1,2,15:00|16:00,2,-1.0,-1.0,30.2,8,2026-12-05T02:30:34Z,-10,3,-5.71,3.0,0.0,6.0,59.6,Clear,24,live_web_scrape
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-05,C,4,2,18:00|19:00,2,4.0,4.0,39.2,2,2026-12-05T08:00:07Z,3,4,3.33,2.0,0.0,12.0,78.0,Cloudy,6,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-06,C,4,4,09:00|10:00|11:00|12:00,4,4.0,4.0,39.2,21,2026-12-04T13:00:07Z,0,2,2.46,93.0,3.7,9.0,65.2,Cloudy,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-07,C,4,3,13:00|14:00|15:00,3,4.0,4.0,39.2,24,2026-12-04T10:43:20Z,-2,3,0.62,70.0,0.7,13.0,65.5,Cloudy,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-08,C,2,5,12:00|13:00|14:00|15:00|16:00,5,2.0,2.0,35.6,8,2026-12-05T02:30:34Z,-5,1,-1.54,3.0,0.0,15.0,47.5,Mostly Cloudy,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-09,C,1,2,14:00|15:00,2,1.0,1.0,33.8,36,2026-12-03T07:00:07Z,-6,2,-3.17,6.0,0.0,10.0,44.7,Cloudy,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-10,C,2,1,15:00,1,2.0,2.0,35.6,2,2026-12-05T08:00:07Z,-6,5,-3.04,15.0,0.0,14.0,52.2,Mostly Cloudy,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,weather_com,The Weather Channel (weather.com),2026-12-11,C,-1,4,13:00|14:00|15:00|16:00,4,-1.0,-1.0,30.2,1,2026-12-05T09:00:06Z,-9,2,-5.29,3.0,0.0,10.0,57.1,Clear,24,live_web_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-05,C,5,1,17:00,1,4.5,4.5,40.1,35,2026-12-03T21:04:10Z,4,6,4.04,,0.0,6.48,80.9,Cloudy,7,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-06,C,4,3,00:00|01:00|02:00,3,3.6,3.6,38.48,2,2026-12-05T08:00:07Z,0,2,2.25,,3.3,14.04,66.1,Cloudy,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-07,C,2,3,13:00|14:00|15:00,3,2.3,2.3,36.14,2,2026-12-05T08:00:07Z,-3,4,-0.81,,0.7,14.04,68.5,Partlycloudy Day,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-08,C,1,3,13:00|14:00|15:00,3,1.4,1.4,34.52,10,2026-12-05T00:00:07Z,-5,2,-2.24,,0.0,19.44,54.1,Cloudy,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-09,C,0,1,14:00,1,-0.5,-0.5,31.1,46,2026-12-02T20:58:54Z,-4,13,-3.11,,0.0,14.4,39.2,Cloudy,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-10,C,-2,4,12:00|13:00|14:00|15:00,4,-1.8,-1.8,28.76,10,2026-12-05T00:00:07Z,-7,1,-4.06,,0.6,4.32,48.3,Cloudy,24,live_official_api
+2026-12-05T09:00:06Z,Beijing,beijing,ZBAA,yr_no,Yr.no (MET Norway),2026-12-11,C,0,1,14:00,1,-0.4,-0.4,31.28,18,2026-12-04T16:00:09Z,-9,4,-5.5,,0.0,5.04,64.6,Clearsky Night,24,live_official_api

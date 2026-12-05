@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T08:00:07Z",
+  "scraped_at_utc": "2026-12-05T09:00:06Z",
   "city": "Chongqing",
   "city_slug": "chongqing",
   "station_icao": "ZUCK",
@@ -18,20 +18,20 @@
     {
       "date": "2026-12-05",
       "unit": "C",
-      "highest_temperature": 19,
+      "highest_temperature": 18,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "16:00"
+        "17:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 19.2,
+      "highest_temperature_exact": 18.4,
       "highest_temperature_exact_hours": [
-        "16:00"
+        "17:00"
       ],
-      "highest_temperature_c": 19.2,
-      "highest_temperature_f": 66.56,
+      "highest_temperature_c": 18.4,
+      "highest_temperature_f": 65.12,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-05T08:00:07Z",
+      "high_first_predicted_at_utc": "2026-12-05T09:00:06Z",
       "lowest_temperature": 13,
       "lowest_temperature_duration_hours": 2,
       "lowest_temperature_hours": [
@@ -39,25 +39,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 13.0,
-      "avg_temperature": 15.47,
+      "avg_temperature": 14.94,
       "max_feels_like": null,
       "min_feels_like": null,
       "max_humidity_pct": 90.8,
-      "min_humidity_pct": 66.4,
-      "avg_humidity_pct": 82.1,
+      "min_humidity_pct": 69.8,
+      "avg_humidity_pct": 84.3,
       "max_precip_prob_pct": null,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": null,
-      "max_wind_speed_kmh": 8.64,
-      "max_wind_speed_mph": 5.37,
+      "max_wind_speed_kmh": 7.2,
+      "max_wind_speed_mph": 4.47,
       "max_wind_gust_kmh": null,
       "max_wind_gust_mph": null,
-      "avg_cloud_cover_pct": 0.8,
-      "avg_pressure_hpa": 1001.9,
-      "max_uv_index": 0.5,
+      "avg_cloud_cover_pct": 0.4,
+      "avg_pressure_hpa": 1001.8,
+      "max_uv_index": 0.1,
       "dominant_condition": "Clearsky Night",
-      "hours_analyzed": 8
+      "hours_analyzed": 7
     },
     {
       "date": "2026-12-06",
@@ -76,7 +76,7 @@
       ],
       "highest_temperature_c": 20.8,
       "highest_temperature_f": 69.44,
-      "consecutive_scrapes_with_same_high": 23,
+      "consecutive_scrapes_with_same_high": 24,
       "high_first_predicted_at_utc": "2026-12-04T10:43:20Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 4,
@@ -132,7 +132,7 @@
       ],
       "highest_temperature_c": 15.4,
       "highest_temperature_f": 59.72,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T08:00:07Z",
       "lowest_temperature": 11,
       "lowest_temperature_duration_hours": 1,
@@ -181,7 +181,7 @@
       ],
       "highest_temperature_c": 11.0,
       "highest_temperature_f": 51.8,
-      "consecutive_scrapes_with_same_high": 21,
+      "consecutive_scrapes_with_same_high": 22,
       "high_first_predicted_at_utc": "2026-12-04T12:00:07Z",
       "lowest_temperature": 9,
       "lowest_temperature_duration_hours": 1,
@@ -226,7 +226,7 @@
       ],
       "highest_temperature_c": 13.1,
       "highest_temperature_f": 55.58,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 7,
       "lowest_temperature_duration_hours": 1,
@@ -278,7 +278,7 @@
       ],
       "highest_temperature_c": 10.87,
       "highest_temperature_f": 51.57,
-      "consecutive_scrapes_with_same_high": 21,
+      "consecutive_scrapes_with_same_high": 22,
       "high_first_predicted_at_utc": "2026-12-04T12:00:07Z",
       "lowest_temperature": 10,
       "lowest_temperature_duration_hours": 14,
@@ -334,7 +334,7 @@
       ],
       "highest_temperature_c": 13.7,
       "highest_temperature_f": 56.66,
-      "consecutive_scrapes_with_same_high": 9,
+      "consecutive_scrapes_with_same_high": 10,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 10,
       "lowest_temperature_duration_hours": 12,
@@ -376,40 +376,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-05T16:00",
-      "date_local": "2026-12-05",
-      "hour_local": "16:00",
-      "time_utc": "2026-12-05T08:00:00Z",
-      "temperature_c": 19.2,
-      "temperature_f": 66.56,
-      "temperature_market": 19,
-      "temperature_market_raw": 19.2,
-      "feels_like_c": null,
-      "feels_like_f": null,
-      "feels_like_market": null,
-      "dew_point_c": 12.9,
-      "dew_point_f": 55.22,
-      "humidity_pct": 66.4,
-      "precip_prob_pct": null,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": null,
-      "wind_speed_kmh": 8.64,
-      "wind_speed_mph": 5.37,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "wind_direction_deg": 203,
-      "wind_direction_cardinal": "SSW",
-      "cloud_cover_pct": 3.1,
-      "pressure_hpa": 1002.7,
-      "visibility_km": null,
-      "uv_index": 0.5,
-      "air_quality_index": null,
-      "condition": "Clearsky Day",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-05T17:00",
       "date_local": "2026-12-05",
       "hour_local": "17:00",
@@ -440,7 +406,7 @@
       "uv_index": 0.1,
       "air_quality_index": null,
       "condition": "Clearsky Day",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": false
     },
     {
@@ -5545,7 +5511,7 @@
     }
   ],
   "extra_metadata": {
-    "updated_at": "2026-12-05T07:19:43Z",
+    "updated_at": "2026-12-05T08:21:26Z",
     "yr_web_coordinates": "29.7192,106.6417"
   }
 }
