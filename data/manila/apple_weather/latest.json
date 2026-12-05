@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T12:00:06Z",
+  "scraped_at_utc": "2026-12-05T13:00:08Z",
   "city": "Manila",
   "city_slug": "manila",
   "station_icao": "RPLL",
@@ -18,20 +18,22 @@
     {
       "date": "2026-12-05",
       "unit": "C",
-      "highest_temperature": 27,
-      "highest_temperature_duration_hours": 1,
+      "highest_temperature": 26,
+      "highest_temperature_duration_hours": 3,
       "highest_temperature_hours": [
-        "20:00"
+        "21:00",
+        "22:00",
+        "23:00"
       ],
-      "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 26.99,
+      "highest_temperature_max_consecutive_hours": 3,
+      "highest_temperature_exact": 26.41,
       "highest_temperature_exact_hours": [
-        "20:00"
+        "21:00"
       ],
-      "highest_temperature_c": 26.99,
-      "highest_temperature_f": 80.58,
+      "highest_temperature_c": 26.41,
+      "highest_temperature_f": 79.54,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-05T12:00:06Z",
+      "high_first_predicted_at_utc": "2026-12-05T13:00:08Z",
       "lowest_temperature": 26,
       "lowest_temperature_duration_hours": 3,
       "lowest_temperature_hours": [
@@ -40,25 +42,25 @@
         "23:00"
       ],
       "lowest_temperature_exact": 25.82,
-      "avg_temperature": 26.3,
-      "max_feels_like": 28,
+      "avg_temperature": 26.08,
+      "max_feels_like": 27,
       "min_feels_like": 27,
       "max_humidity_pct": 79.0,
-      "min_humidity_pct": 73.0,
-      "avg_humidity_pct": 76.5,
+      "min_humidity_pct": 76.0,
+      "avg_humidity_pct": 77.7,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
       "total_snow_cm": 0.0,
-      "max_wind_speed_kmh": 5.64,
-      "max_wind_speed_mph": 3.5,
-      "max_wind_gust_kmh": 18.7,
-      "max_wind_gust_mph": 11.62,
-      "avg_cloud_cover_pct": 15.0,
+      "max_wind_speed_kmh": 5.57,
+      "max_wind_speed_mph": 3.46,
+      "max_wind_gust_kmh": 17.76,
+      "max_wind_gust_mph": 11.04,
+      "avg_cloud_cover_pct": 17.0,
       "avg_pressure_hpa": 1013.7,
       "max_uv_index": 0.0,
-      "dominant_condition": "Clear",
-      "hours_analyzed": 4
+      "dominant_condition": "MostlyClear",
+      "hours_analyzed": 3
     },
     {
       "date": "2026-12-06",
@@ -77,7 +79,7 @@
       ],
       "highest_temperature_c": 33.04,
       "highest_temperature_f": 91.47,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-05T11:00:06Z",
       "lowest_temperature": 24,
       "lowest_temperature_duration_hours": 2,
@@ -122,7 +124,7 @@
       ],
       "highest_temperature_c": 32.67,
       "highest_temperature_f": 90.81,
-      "consecutive_scrapes_with_same_high": 2,
+      "consecutive_scrapes_with_same_high": 3,
       "high_first_predicted_at_utc": "2026-12-05T11:00:06Z",
       "lowest_temperature": 24,
       "lowest_temperature_duration_hours": 6,
@@ -172,7 +174,7 @@
       ],
       "highest_temperature_c": 32.88,
       "highest_temperature_f": 91.18,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-05T08:00:07Z",
       "lowest_temperature": 24,
       "lowest_temperature_duration_hours": 2,
@@ -217,7 +219,7 @@
       ],
       "highest_temperature_c": 32.97,
       "highest_temperature_f": 91.35,
-      "consecutive_scrapes_with_same_high": 7,
+      "consecutive_scrapes_with_same_high": 8,
       "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 6,
@@ -265,7 +267,7 @@
       ],
       "highest_temperature_c": 32.7,
       "highest_temperature_f": 90.86,
-      "consecutive_scrapes_with_same_high": 4,
+      "consecutive_scrapes_with_same_high": 5,
       "high_first_predicted_at_utc": "2026-12-05T07:00:06Z",
       "lowest_temperature": 23,
       "lowest_temperature_duration_hours": 2,
@@ -311,7 +313,7 @@
       ],
       "highest_temperature_c": 32.24,
       "highest_temperature_f": 90.03,
-      "consecutive_scrapes_with_same_high": 19,
+      "consecutive_scrapes_with_same_high": 20,
       "high_first_predicted_at_utc": "2026-12-04T16:00:09Z",
       "lowest_temperature": 25,
       "lowest_temperature_duration_hours": 5,
@@ -346,40 +348,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-05T20:00",
-      "date_local": "2026-12-05",
-      "hour_local": "20:00",
-      "time_utc": "2026-12-05T12:00:00Z",
-      "temperature_c": 26.99,
-      "temperature_f": 80.58,
-      "temperature_market": 27,
-      "temperature_market_raw": 26.99,
-      "feels_like_c": 27.7,
-      "feels_like_f": 81.86,
-      "feels_like_market": 28,
-      "dew_point_c": 21.74,
-      "dew_point_f": 71.13,
-      "humidity_pct": 73.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 5.64,
-      "wind_speed_mph": 3.5,
-      "wind_gust_kmh": 18.7,
-      "wind_gust_mph": 11.62,
-      "wind_direction_deg": 92,
-      "wind_direction_cardinal": "E",
-      "cloud_cover_pct": 9.0,
-      "pressure_hpa": 1013.6,
-      "visibility_km": 31.98,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "Clear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-05T21:00",
       "date_local": "2026-12-05",
       "hour_local": "21:00",
@@ -410,7 +378,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Clear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -444,7 +412,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -478,7 +446,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "MostlyClear",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5379,7 +5347,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 228,
+    "hours_count": 227,
     "reported_location": "Manila, Philippines"
   }
 }
