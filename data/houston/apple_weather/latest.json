@@ -1,5 +1,5 @@
 {
-  "scraped_at_utc": "2026-12-05T04:00:07Z",
+  "scraped_at_utc": "2026-12-05T05:00:06Z",
   "city": "Houston",
   "city_slug": "houston",
   "station_icao": "KHOU",
@@ -18,32 +18,32 @@
     {
       "date": "2026-12-04",
       "unit": "F",
-      "highest_temperature": 73,
+      "highest_temperature": 72,
       "highest_temperature_duration_hours": 1,
       "highest_temperature_hours": [
-        "22:00"
+        "23:00"
       ],
       "highest_temperature_max_consecutive_hours": 1,
-      "highest_temperature_exact": 72.72,
+      "highest_temperature_exact": 72.39,
       "highest_temperature_exact_hours": [
-        "22:00"
+        "23:00"
       ],
-      "highest_temperature_c": 22.62,
-      "highest_temperature_f": 72.72,
+      "highest_temperature_c": 22.44,
+      "highest_temperature_f": 72.39,
       "consecutive_scrapes_with_same_high": 1,
-      "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
+      "high_first_predicted_at_utc": "2026-12-05T05:00:06Z",
       "lowest_temperature": 72,
       "lowest_temperature_duration_hours": 1,
       "lowest_temperature_hours": [
         "23:00"
       ],
       "lowest_temperature_exact": 72.39,
-      "avg_temperature": 72.56,
+      "avg_temperature": 72.39,
       "max_feels_like": 74,
       "min_feels_like": 74,
       "max_humidity_pct": 96.0,
-      "min_humidity_pct": 94.0,
-      "avg_humidity_pct": 95.0,
+      "min_humidity_pct": 96.0,
+      "avg_humidity_pct": 96.0,
       "max_precip_prob_pct": 0.0,
       "total_precip_mm": 0.0,
       "total_rain_mm": 0.0,
@@ -52,11 +52,11 @@
       "max_wind_speed_mph": 5.54,
       "max_wind_gust_kmh": 25.54,
       "max_wind_gust_mph": 15.87,
-      "avg_cloud_cover_pct": 62.0,
-      "avg_pressure_hpa": 1016.1,
+      "avg_cloud_cover_pct": 92.0,
+      "avg_pressure_hpa": 1016.2,
       "max_uv_index": 0.0,
-      "dominant_condition": "MostlyClear",
-      "hours_analyzed": 2
+      "dominant_condition": "Cloudy",
+      "hours_analyzed": 1
     },
     {
       "date": "2026-12-05",
@@ -73,7 +73,7 @@
       ],
       "highest_temperature_c": 26.41,
       "highest_temperature_f": 79.54,
-      "consecutive_scrapes_with_same_high": 3,
+      "consecutive_scrapes_with_same_high": 4,
       "high_first_predicted_at_utc": "2026-12-05T02:30:34Z",
       "lowest_temperature": 71,
       "lowest_temperature_duration_hours": 6,
@@ -123,7 +123,7 @@
       ],
       "highest_temperature_c": 24.09,
       "highest_temperature_f": 75.36,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
       "lowest_temperature": 60,
       "lowest_temperature_duration_hours": 1,
@@ -167,7 +167,7 @@
       ],
       "highest_temperature_c": 18.26,
       "highest_temperature_f": 64.87,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
       "lowest_temperature": 51,
       "lowest_temperature_duration_hours": 3,
@@ -213,7 +213,7 @@
       ],
       "highest_temperature_c": 17.01,
       "highest_temperature_f": 62.62,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
       "lowest_temperature": 47,
       "lowest_temperature_duration_hours": 2,
@@ -257,7 +257,7 @@
       ],
       "highest_temperature_c": 16.49,
       "highest_temperature_f": 61.68,
-      "consecutive_scrapes_with_same_high": 1,
+      "consecutive_scrapes_with_same_high": 2,
       "high_first_predicted_at_utc": "2026-12-05T04:00:07Z",
       "lowest_temperature": 51,
       "lowest_temperature_duration_hours": 4,
@@ -303,7 +303,7 @@
       ],
       "highest_temperature_c": 18.11,
       "highest_temperature_f": 64.6,
-      "consecutive_scrapes_with_same_high": 5,
+      "consecutive_scrapes_with_same_high": 6,
       "high_first_predicted_at_utc": "2026-12-05T00:00:07Z",
       "lowest_temperature": 47,
       "lowest_temperature_duration_hours": 2,
@@ -335,40 +335,6 @@
   ],
   "hourly_7day_forecast": [
     {
-      "time_local": "2026-12-04T22:00",
-      "date_local": "2026-12-04",
-      "hour_local": "22:00",
-      "time_utc": "2026-12-05T04:00:00Z",
-      "temperature_c": 22.62,
-      "temperature_f": 72.72,
-      "temperature_market": 73,
-      "temperature_market_raw": 72.72,
-      "feels_like_c": 23.37,
-      "feels_like_f": 74.07,
-      "feels_like_market": 74,
-      "dew_point_c": 21.6,
-      "dew_point_f": 70.88,
-      "humidity_pct": 94.0,
-      "precip_prob_pct": 0.0,
-      "precip_mm": 0.0,
-      "rain_mm": 0.0,
-      "snow_cm": 0.0,
-      "wind_speed_kmh": 7.23,
-      "wind_speed_mph": 4.49,
-      "wind_gust_kmh": 24.29,
-      "wind_gust_mph": 15.09,
-      "wind_direction_deg": 152,
-      "wind_direction_cardinal": "SSE",
-      "cloud_cover_pct": 32.0,
-      "pressure_hpa": 1016.0,
-      "visibility_km": 14.36,
-      "uv_index": 0.0,
-      "air_quality_index": null,
-      "condition": "MostlyClear",
-      "is_daily_high_hour": true,
-      "is_daily_low_hour": false
-    },
-    {
       "time_local": "2026-12-04T23:00",
       "date_local": "2026-12-04",
       "hour_local": "23:00",
@@ -399,7 +365,7 @@
       "uv_index": 0.0,
       "air_quality_index": null,
       "condition": "Cloudy",
-      "is_daily_high_hour": false,
+      "is_daily_high_hour": true,
       "is_daily_low_hour": true
     },
     {
@@ -5300,7 +5266,7 @@
     }
   ],
   "extra_metadata": {
-    "hours_count": 226,
+    "hours_count": 225,
     "reported_location": "Houston, TX"
   }
 }
